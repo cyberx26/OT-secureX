@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0a101a">
+  <meta name="description" content="OT SecureX static cybersecurity operations dashboard demo.">
+  <title>OT SecureX | SOC Dashboard Demo</title>
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./app.js" defer></script>
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#overview" aria-label="OT SecureX overview">
+        <span class="brand-mark">SX</span>
+        <span class="brand-copy"><strong>OT SecureX</strong><small>Security operations</small></span>
+      </a>
+      <p class="side-label">WORKSPACE</p>
+      <nav class="side-nav" aria-label="Dashboard sections">
+        <a class="nav-link active" href="#overview"><span class="nav-icon">◫</span> Overview</a>
+        <a class="nav-link" href="#network"><span class="nav-icon">⌁</span> Network activity <span class="nav-count">08</span></a>
+        <a class="nav-link" href="#alerts"><span class="nav-icon">◇</span> Threat alerts <span class="nav-count alert-count">04</span></a>
+        <a class="nav-link" href="#devices"><span class="nav-icon">▦</span> OT assets</a>
+        <a class="nav-link" href="#investigate"><span class="nav-icon">⌕</span> Investigate</a>
+      </nav>
+      <div class="sidebar-spacer"></div>
+      <div class="sidebar-note">
+        <span class="note-icon">i</span>
+        <div><strong>Static demo</strong><p>Sample data only. No live monitoring or controls.</p></div>
+      </div>
+      <div class="profile">
+        <div class="avatar">SX</div>
+        <div><strong>Security team</strong><small>Demo workspace</small></div>
+        <span class="profile-menu" aria-hidden="true">···</span>
+      </div>
+    </aside>
+
+    <main class="main-content" id="overview">
+      <header class="topbar">
+        <button class="icon-button mobile-menu" id="menuToggle" type="button" aria-label="Open navigation" aria-expanded="false">☰</button>
+        <div class="breadcrumb"><span>Workspace</span><span class="crumb-separator">/</span><strong>Overview</strong></div>
+        <div class="topbar-actions">
+          <span class="demo-pill"><span class="demo-dot"></span> DEMO ENVIRONMENT</span>
+          <button class="icon-button" id="exportButton" type="button" aria-label="Export demo report" title="Export demo report">↓</button>
+          <span class="topbar-divider"></span>
+          <span class="clock" id="clock">--:--:--</span>
+          <span class="avatar avatar-small" aria-label="Demo workspace profile">SX</span>
+        </div>
+      </header>
+
+      <div class="content-wrap">
+        <section class="page-heading">
+          <div>
+            <div class="eyebrow">INDUSTRIAL SECURITY <span class="eyebrow-slash">/</span> OVERVIEW</div>
+            <h1>Security overview</h1>
+            <p>A clear view of your sample OT environment and security posture.</p>
+          </div>
+          <div class="heading-actions">
+            <span class="updated-label"><span class="updated-dot"></span> Sample snapshot · <span id="updatedTime">static data</span></span>
+            <button class="button button-secondary" id="refreshButton" type="button"><span class="button-symbol">↻</span> Refresh demo</button>
+          </div>
+        </section>
+
+        <section class="notice-banner" aria-label="Demo data notice">
+          <span class="notice-symbol">!</span>
+          <p><strong>Demonstration view</strong> — metrics and events on this page are illustrative sample data. This static site is not connected to the OT SecureX Flask backend or a live network.</p>
+          <button class="notice-close" type="button" id="dismissNotice" aria-label="Dismiss notice">×</button>
+        </section>
+
+        <section class="metric-grid" aria-label="Sample security metrics">
+          <article class="metric-card">
+            <div class="metric-top"><span class="metric-title">Threats detected</span><span class="metric-icon icon-red">◇</span></div>
+            <div class="metric-value" id="metricThreats">24</div>
+            <div class="metric-foot"><span class="trend trend-up">↑ 12.8%</span><span>vs. previous period</span></div>
+            <div class="sparkline spark-red" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+          </article>
+          <article class="metric-card">
+            <div class="metric-top"><span class="metric-title">Assets monitored</span><span class="metric-icon icon-blue">▦</span></div>
+            <div class="metric-value">128</div>
+            <div class="metric-foot"><span class="trend trend-neutral">● 121 online</span><span>7 need attention</span></div>
+            <div class="sparkline spark-blue" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+          </article>
+          <article class="metric-card">
+            <div class="metric-top"><span class="metric-title">Open incidents</span><span class="metric-icon icon-amber">⌑</span></div>
+            <div class="metric-value" id="metricIncidents">07</div>
+            <div class="metric-foot"><span class="trend trend-down">↓ 2 resolved</span><span>since yesterday</span></div>
+            <div class="sparkline spark-amber" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+          </article>
+          <article class="metric-card posture-card">
+            <div class="metric-top"><span class="metric-title">Security posture</span><span class="metric-icon icon-green">✓</span></div>
+            <div class="posture-row"><div class="posture-value">84<span>/100</span></div><span class="posture-status">GOOD</span></div>
+            <div class="posture-track"><span></span></div>
+            <div class="metric-foot"><span>Overall environment score</span><span>+4 this week</span></div>
+          </article>
+        </section>
+
+        <section class="primary-grid" id="network">
+          <article class="panel traffic-panel">
+            <div class="panel-heading">
+              <div><div class="section-kicker">NETWORK TELEMETRY</div><h2>Traffic overview</h2></div>
+              <div class="chart-controls" role="group" aria-label="Traffic chart range">
+                <button class="range-button active" type="button" data-range="24h" aria-pressed="true">24h</button>
+                <button class="range-button" type="button" data-range="7d" aria-pressed="false">7d</button>
+                <button class="range-button" type="button" data-range="30d" aria-pressed="false">30d</button>
+              </div>
+            </div>
+            <div class="chart-summary"><strong>18.6k</strong><span>Events</span><span class="summary-separator"></span><span class="trend trend-up">↑ 8.2%</span><span class="summary-note">from previous period</span></div>
+            <div class="chart-wrap"><canvas id="trafficChart" aria-label="Illustrative network events trend" role="img"></canvas><div class="chart-legend"><span><i class="legend-dot dot-cyan"></i> Normal traffic</span><span><i class="legend-dot dot-violet"></i> Flagged activity</span></div></div>
+          </article>
+
+          <article class="panel severity-panel">
+            <div class="panel-heading">
+              <div><div class="section-kicker">DETECTION SUMMARY</div><h2>Severity breakdown</h2></div>
+              <button class="more-button" id="severityInfo" type="button" aria-label="About sample severity chart">···</button>
+            </div>
+            <div class="severity-chart-area">
+              <canvas id="severityChart" aria-label="Illustrative severity breakdown: 4 critical, 8 high, 12 medium, 18 low" role="img"></canvas>
+              <div class="donut-center"><strong>42</strong><span>EVENTS</span></div>
+            </div>
+            <div class="severity-legend">
+              <div><i class="severity-dot critical-dot"></i><span>Critical</span><strong>04</strong></div>
+              <div><i class="severity-dot high-dot"></i><span>High</span><strong>08</strong></div>
+              <div><i class="severity-dot medium-dot"></i><span>Medium</span><strong>12</strong></div>
+              <div><i class="severity-dot low-dot"></i><span>Low</span><strong>18</strong></div>
+            </div>
+          </article>
+        </section>
+
+        <section class="secondary-grid">
+          <article class="panel alerts-panel" id="alerts">
+            <div class="panel-heading">
+              <div><div class="section-kicker">REQUIRES REVIEW</div><h2>Recent threat alerts <span class="heading-count" id="visibleAlertCount">04</span></h2></div>
+              <div class="panel-heading-actions">
+                <label class="sr-only" for="alertFilter">Filter alerts by severity</label>
+                <select id="alertFilter" class="select-control"><option value="all">All severity</option><option value="critical">Critical</option><option value="high">High</option><option value="medium">Medium</option></select>
+                <a class="text-link" href="#alerts">View all <span>→</span></a>
+              </div>
+            </div>
+            <div class="alert-table-wrap">
+              <table class="alert-table">
+                <thead><tr><th>ALERT</th><th>SOURCE</th><th>SEVERITY</th><th>DETECTED</th><th>STATUS</th><th aria-label="Actions"></th></tr></thead>
+                <tbody id="alertRows"></tbody>
+              </table>
+            </div>
+            <div class="table-footer"><span id="alertFooter">Showing sample alerts</span><button class="text-link-button" type="button" id="addDemoAlert">＋ Add demo event</button></div>
+          </article>
+
+          <article class="panel assets-panel" id="devices">
+            <div class="panel-heading">
+              <div><div class="section-kicker">OT ENVIRONMENT</div><h2>Asset health</h2></div>
+              <a class="text-link" href="#devices">Inventory <span>→</span></a>
+            </div>
+            <div class="asset-summary">
+              <div class="asset-ring" aria-label="121 of 128 assets online"><span><strong>121</strong><small>ONLINE</small></span></div>
+              <div class="asset-breakdown">
+                <div><span><i class="asset-dot online-dot"></i>Online</span><strong>121</strong></div>
+                <div><span><i class="asset-dot warning-dot"></i>At risk</span><strong>05</strong></div>
+                <div><span><i class="asset-dot offline-dot"></i>Offline</span><strong>02</strong></div>
+              </div>
+            </div>
+            <div class="asset-divider"></div>
+            <div class="asset-detail"><span>Most affected zone</span><strong>Production line 03</strong><span class="severity-tag severity-high">2 alerts</span></div>
+            <div class="asset-detail"><span>Last inventory sync</span><strong>Sample snapshot</strong><span class="asset-time">—</span></div>
+          </article>
+        </section>
+
+        <section class="investigation-grid" id="investigate">
+          <article class="panel tool-panel">
+            <div class="panel-heading">
+              <div><div class="section-kicker">LOCAL DEMO TOOL</div><h2>Flow risk estimator</h2></div>
+              <span class="tool-badge">Illustrative rules</span>
+            </div>
+            <p class="tool-description">Try sample traffic features. This browser-only example uses simple thresholds—not the trained IDS model.</p>
+            <form id="flowForm" class="tool-form">
+              <label>Requests / session<input type="number" name="requests" min="0" max="1000000" value="35" required></label>
+              <label>Failed logins<input type="number" name="logins" min="0" max="1000000" value="1" required></label>
+              <label>Packet size (bytes)<input type="number" name="packet" min="0" max="10000000" value="420" required></label>
+              <label>File entropy<input type="number" name="entropy" min="0" max="8" step="0.1" value="2.8" required></label>
+              <button class="button button-primary" type="submit">Estimate risk <span>→</span></button>
+            </form>
+            <div class="tool-result" id="flowResult" aria-live="polite">Enter feature values and run an illustrative estimate.</div>
+          </article>
+          <article class="panel prediction-panel">
+            <div class="panel-heading">
+              <div><div class="section-kicker">MODEL CONCEPT</div><h2>Attack prediction</h2></div>
+              <span class="badge-muted">Sample</span>
+            </div>
+            <div class="prediction-content">
+              <div class="prediction-icon">↗</div>
+              <div><strong>Elevated activity possible</strong><p>Illustrative prediction from synthetic recent events.</p></div>
+            </div>
+            <div class="prediction-meter"><div class="meter-label"><span>Sample risk level</span><strong>Moderate</strong></div><div class="posture-track"><span class="meter-medium"></span></div></div>
+            <div class="prediction-foot"><span>3 of 10 sample signals flagged</span><a href="#network">View activity →</a></div>
+          </article>
+        </section>
+
+        <footer class="footer">
+          <span>OT SecureX <span class="footer-version">STATIC DEMO</span></span>
+          <span>Illustrative data only · Not connected to a live OT network</span>
+          <a href="#overview">Back to overview ↑</a>
+        </footer>
+      </div>
+    </main>
+  </div>
+  <div class="toast-region" id="toastRegion" aria-live="polite" aria-atomic="true"></div>
+</body>
+</html>

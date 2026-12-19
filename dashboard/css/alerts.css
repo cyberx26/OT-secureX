@@ -1,0 +1,372 @@
+/* dashboard/css/alerts.css */
+/* Alert feed and notification styles */
+
+/* ─────────────────────────────────────────
+   ALERTS FEED CONTAINER
+───────────────────────────────────────── */
+.alerts-card {
+  max-height    : 420px;
+  display       : flex;
+  flex-direction: column;
+}
+
+.alerts-feed {
+  overflow-y    : auto;
+  max-height    : 320px;
+  display       : flex;
+  flex-direction: column;
+  gap           : 8px;
+  padding-right : 4px;
+}
+
+.no-alerts {
+  text-align : center;
+  color      : var(--text-dim);
+  font-size  : 12px;
+  padding    : 30px 0;
+}
+
+/* ─────────────────────────────────────────
+   SINGLE ALERT ITEM
+───────────────────────────────────────── */
+.alert-item {
+  padding       : 12px 14px;
+  border-radius : 8px;
+  border-left   : 4px solid var(--border);
+  background    : var(--bg-secondary);
+  transition    : transform 0.2s;
+  animation     : slideIn 0.3s ease;
+  cursor        : pointer;
+}
+
+.alert-item:hover {
+  transform : translateX(3px);
+}
+
+@keyframes slideIn {
+  from {
+    opacity   : 0;
+    transform : translateX(-10px);
+  }
+  to {
+    opacity   : 1;
+    transform : translateX(0);
+  }
+}
+
+/* ─────────────────────────────────────────
+   SEVERITY COLORS
+───────────────────────────────────────── */
+.alert-item.critical {
+  border-left-color : var(--critical);
+  background        : rgba(255, 51, 102, 0.08);
+}
+
+.alert-item.high {
+  border-left-color : var(--high);
+  background        : rgba(255, 140, 0, 0.08);
+}
+
+.alert-item.medium {
+  border-left-color : var(--medium);
+  background        : rgba(255, 215, 0, 0.08);
+}
+
+.alert-item.low {
+  border-left-color : var(--low);
+  background        : rgba(0, 255, 136, 0.08);
+}
+
+.alert-item.resolved {
+  border-left-color : var(--text-dim);
+  background        : var(--bg-card);
+  opacity           : 0.6;
+}
+
+/* ─────────────────────────────────────────
+   ALERT HEADER ROW
+───────────────────────────────────────── */
+.alert-header {
+  display         : flex;
+  justify-content : space-between;
+  align-items     : center;
+  margin-bottom   : 6px;
+}
+
+.alert-type {
+  font-size   : 12px;
+  font-weight : 700;
+  color       : var(--text-primary);
+}
+
+.alert-time {
+  font-size : 10px;
+  color     : var(--text-dim);
+  font-family: monospace;
+}
+
+/* ─────────────────────────────────────────
+   ALERT BODY
+───────────────────────────────────────── */
+.alert-body {
+  display     : flex;
+  align-items : center;
+  gap         : 8px;
+  flex-wrap   : wrap;
+}
+
+.alert-ip {
+  font-size   : 11px;
+  font-family : monospace;
+  color       : var(--accent-blue);
+  background  : rgba(0, 212, 255, 0.1);
+  padding     : 2px 8px;
+  border-radius: 4px;
+}
+
+.alert-severity {
+  font-size     : 10px;
+  font-weight   : 700;
+  padding       : 2px 8px;
+  border-radius : 4px;
+  text-transform: uppercase;
+}
+
+.alert-severity.critical {
+  background : rgba(255, 51, 102, 0.2);
+  color      : var(--critical);
+}
+
+.alert-severity.high {
+  background : rgba(255, 140, 0, 0.2);
+  color      : var(--high);
+}
+
+.alert-severity.medium {
+  background : rgba(255, 215, 0, 0.2);
+  color      : var(--medium);
+}
+
+.alert-severity.low {
+  background : rgba(0, 255, 136, 0.2);
+  color      : var(--low);
+}
+
+.alert-risk {
+  font-size : 11px;
+  color     : var(--text-secondary);
+  margin-left: auto;
+}
+
+/* ─────────────────────────────────────────
+   ALERT ACTION BADGE
+───────────────────────────────────────── */
+.alert-action {
+  font-size     : 10px;
+  font-weight   : 700;
+  padding       : 2px 8px;
+  border-radius : 4px;
+  text-transform: uppercase;
+}
+
+.alert-action.block {
+  background : rgba(255, 51, 102, 0.15);
+  color      : var(--critical);
+  border     : 1px solid var(--critical);
+}
+
+.alert-action.alert {
+  background : rgba(255, 215, 0, 0.15);
+  color      : var(--medium);
+  border     : 1px solid var(--medium);
+}
+
+.alert-action.monitor {
+  background : rgba(0, 212, 255, 0.15);
+  color      : var(--accent-blue);
+  border     : 1px solid var(--accent-blue);
+}
+
+.alert-action.allow {
+  background : rgba(0, 255, 136, 0.15);
+  color      : var(--low);
+  border     : 1px solid var(--low);
+}
+
+/* ─────────────────────────────────────────
+   ALERT SUMMARY TEXT
+───────────────────────────────────────── */
+.alert-summary {
+  font-size   : 11px;
+  color       : var(--text-secondary);
+  margin-top  : 6px;
+  line-height : 1.4;
+}
+
+/* ─────────────────────────────────────────
+   ALERT ID
+───────────────────────────────────────── */
+.alert-id {
+  font-size   : 10px;
+  font-family : monospace;
+  color       : var(--text-dim);
+  margin-top  : 4px;
+}
+
+/* ─────────────────────────────────────────
+   DEVICE LIST ITEMS
+───────────────────────────────────────── */
+.devices-list {
+  display       : flex;
+  flex-direction: column;
+  gap           : 8px;
+  max-height    : 280px;
+  overflow-y    : auto;
+}
+
+.device-item {
+  width         : 100%;
+  display       : flex;
+  align-items   : center;
+  gap           : 10px;
+  padding       : 10px 12px;
+  background    : var(--bg-secondary);
+  border-radius : 8px;
+  border        : 1px solid var(--border);
+  transition    : border-color 0.2s;
+  color         : inherit;
+  text-align    : left;
+  cursor        : pointer;
+}
+
+.device-item:hover {
+  border-color : var(--accent-blue);
+}
+
+.device-dot {
+  width         : 8px;
+  height        : 8px;
+  border-radius : 50%;
+  flex-shrink   : 0;
+}
+
+.device-dot.online  {
+  background : var(--low);
+  box-shadow : 0 0 6px var(--low);
+  animation  : pulse 2s infinite;
+}
+
+.device-dot.offline {
+  background : var(--text-dim);
+}
+
+.device-info {
+  flex : 1;
+  min-width: 0;
+}
+
+.device-name {
+  font-size     : 12px;
+  font-weight   : 600;
+  color         : var(--text-primary);
+  white-space   : nowrap;
+  overflow      : hidden;
+  text-overflow : ellipsis;
+}
+
+.device-meta {
+  font-size : 10px;
+  color     : var(--text-dim);
+}
+
+.device-risk {
+  font-size     : 10px;
+  font-weight   : 700;
+  padding       : 2px 6px;
+  border-radius : 4px;
+  text-transform: uppercase;
+}
+
+.device-risk.critical {
+  background : rgba(255,51,102,0.2);
+  color      : var(--critical);
+}
+
+.device-risk.high {
+  background : rgba(255,140,0,0.2);
+  color      : var(--high);
+}
+
+.device-risk.medium {
+  background : rgba(255,215,0,0.2);
+  color      : var(--medium);
+}
+
+.device-risk.low {
+  background : rgba(0,255,136,0.2);
+  color      : var(--low);
+}
+
+/* ─────────────────────────────────────────
+   NOTIFICATION TOAST
+───────────────────────────────────────── */
+.toast {
+  position      : fixed;
+  bottom        : 24px;
+  right         : 24px;
+  padding       : 14px 20px;
+  background    : var(--bg-card);
+  border        : 1px solid var(--border);
+  border-radius : 10px;
+  font-size     : 13px;
+  color         : var(--text-primary);
+  z-index       : 999;
+  animation     : toastIn 0.3s ease;
+  box-shadow    : 0 8px 25px rgba(0,0,0,0.4);
+  max-width     : 300px;
+}
+
+.toast.success { border-left: 4px solid var(--low); }
+.toast.error   { border-left: 4px solid var(--critical); }
+.toast.warning { border-left: 4px solid var(--medium); }
+
+.alert-controls {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-top: 6px;
+}
+
+.alert-controls .button {
+  min-height: 28px;
+  padding: 4px 8px;
+  font-size: 10px;
+}
+
+.result-status {
+  display: block;
+  margin-bottom: 5px;
+  font-size: 13px;
+}
+
+.result-status.malware { color: var(--critical); }
+.result-status.benign { color: var(--low); }
+.result-reason { margin: 6px 0 0; color: var(--text-secondary); font-size: 11px; }
+.analysis-result.threat-result { border-color: rgba(251, 113, 133, .45); color: var(--text-primary); }
+
+@media (max-width: 480px) {
+  .alerts-card { max-height: none; }
+  .alerts-feed { max-height: 360px; }
+}
+
+@keyframes toastIn {
+  from {
+    opacity   : 0;
+    transform : translateY(20px);
+  }
+  to {
+    opacity   : 1;
+    transform : translateY(0);
+  }
+}

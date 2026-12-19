@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b1220">
+  <title>OT SecureX | Security Operations Center</title>
+  <link rel="stylesheet" href="/dashboard/css/style.css">
+  <link rel="stylesheet" href="/dashboard/css/alerts.css">
+</head>
+<body>
+  <div class="auth-gate" id="authGate" role="dialog" aria-modal="true" aria-labelledby="loginTitle">
+    <form class="auth-card" id="loginForm">
+      <div class="brand-mark">SX</div>
+      <p class="eyebrow">LOCAL OPERATIONS CONSOLE</p>
+      <h1 id="loginTitle">Sign in to SecureX</h1>
+      <p class="muted">Authenticate to view this local monitoring dashboard.</p>
+      <label for="username">Username</label>
+      <input id="username" name="username" autocomplete="username" required>
+      <label for="password">Password</label>
+      <input id="password" name="password" type="password" autocomplete="current-password" required>
+      <p class="form-error" id="loginError" role="alert"></p>
+      <button class="button primary" type="submit">Sign in</button>
+      <p class="auth-footnote">Loopback-only service · passive monitoring · no automatic blocking</p>
+    </form>
+  </div>
+
+  <header class="topbar">
+    <a class="brand" href="/" aria-label="OT SecureX home">
+      <span class="brand-mark">SX</span>
+      <span><strong>OT SecureX</strong><small>Security operations center</small></span>
+    </a>
+    <div class="topbar-actions">
+      <span class="mode-pill"><span class="live-dot"></span> PASSIVE MONITORING</span>
+      <div class="server-status" id="serverStatus"><span class="status-dot offline"></span><span>Connecting</span></div>
+      <span class="header-time" id="headerTime"></span>
+      <button class="button quiet" id="logoutButton" type="button">Sign out</button>
+    </div>
+  </header>
+
+  <main class="page-shell">
+    <section class="page-heading">
+      <div>
+        <p class="eyebrow">INDUSTRIAL NETWORK DEFENSE</p>
+        <h1>Security overview</h1>
+        <p class="muted">Review submitted traffic, model findings, alerts and device inventory.</p>
+      </div>
+      <span class="local-badge">LOCAL CONSOLE</span>
+    </section>
+
+    <section class="stats-row" aria-label="Security summary">
+      <article class="stat-card"><span class="stat-label">Total alerts</span><strong class="stat-number" id="totalAlerts">0</strong><span class="stat-note">Recorded detections</span></article>
+      <article class="stat-card"><span class="stat-label">Active alerts</span><strong class="stat-number" id="activeAlertCount">0</strong><span class="stat-note">Require analyst review</span></article>
+      <article class="stat-card"><span class="stat-label">Online devices</span><strong class="stat-number" id="onlineDevices">0</strong><span class="stat-note">From local inventory</span></article>
+      <article class="stat-card"><span class="stat-label">Prediction risk</span><strong class="stat-number risk-low" id="riskLevel">LOW</strong><span class="stat-note">Sliding-window estimate</span></article>
+    </section>
+
+    <section class="dashboard-grid">
+      <div class="column">
+        <article class="card">
+          <div class="card-header">
+            <div><p class="eyebrow">TELEMETRY</p><h2>Traffic analysis</h2></div>
+            <span class="badge blue">Operator submitted</span>
+          </div>
+          <p class="card-description">No packet capture is enabled. Submit a flow record to run the IDS and update prediction history.</p>
+          <form id="trafficForm" class="traffic-form">
+            <label>Source IP<input id="trafficIp" value="192.168.1.10" required autocomplete="off"></label>
+            <label>Requests<input id="requestCount" type="number" min="0" max="1000000" value="24" required></label>
+            <label>Packet size (bytes)<input id="packetSize" type="number" min="0" max="10000000" value="512" required></label>
+            <label>Login failures<input id="loginAttempts" type="number" min="0" max="1000000" value="0" required></label>
+            <label>Entropy<input id="trafficEntropy" type="number" min="0" max="8" step="0.01" value="2.4" required></label>
+            <label>Duration (seconds)<input id="durationSec" type="number" min="0" max="10000000" value="12" required></label>
+            <label>Protocol<select id="protocol"><option>TCP</option><option>UDP</option><option>HTTP</option><option>MQTT</option><option>Modbus</option></select></label>
+            <button class="button primary submit-traffic" type="submit">Analyze flow</button>
+          </form>
+          <div class="analysis-result" id="analysisResult" aria-live="polite">Submit a flow record to see the model result.</div>
+        </article>
+
+        <article class="card">
+          <div class="card-header"><div><p class="eyebrow">NETWORK</p><h2>Submitted traffic trend</h2></div><span class="badge">Recent activity</span></div>
+          <canvas id="trafficChart" role="img" aria-label="Recent submitted traffic volume"></canvas>
+        </article>
+
+        <article class="card">
+          <div class="card-header"><div><p class="eyebrow">THREAT INTELLIGENCE</p><h2>Alert severity distribution</h2></div></div>
+          <canvas id="threatChart" role="img" aria-label="Alert counts grouped by severity"></canvas>
+        </article>
+
+        <article class="card">
+          <div class="card-header"><div><p class="eyebrow">FILE TRIAGE</p><h2>Malware feature assessment</h2></div><span class="badge">Model-based</span></div>
+          <p class="card-description">This evaluates file metadata/features only; it does not upload or inspect executable contents.</p>
+          <form id="malwareForm" class="scanner-grid">
+            <label>File label<input id="fileName" maxlength="160" placeholder="sample.exe" value="sample.exe"></label>
+            <label>File size (KB)<input id="fileSize" type="number" min="0" max="100000000" value="450" required></label>
+            <label>Entropy (0–8)<input id="fileEntropy" type="number" min="0" max="8" step="0.01" value="6.8" required></label>
+            <label>Import count<input id="numImports" type="number" min="0" max="100000" value="10" required></label>
+            <label>Section count<input id="numSections" type="number" min="0" max="10000" value="4" required></label>
+            <label>Packed<select id="isPacked"><option value="0">No</option><option value="1">Yes</option></select></label>
+            <label>Base64 indicators<select id="hasBase64"><option value="0">No</option><option value="1">Yes</option></select></label>
+            <label>Suspicious strings<select id="hasSuspicious"><option value="0">No</option><option value="1">Yes</option></select></label>
+            <button class="button primary submit-traffic" type="submit">Assess file features</button>
+          </form>
+          <div class="scanner-result" id="scannerResult" aria-live="polite">Enter file feature values and submit for assessment.</div>
+        </article>
+      </div>
+
+      <div class="column">
+        <article class="card alerts-card">
+          <div class="card-header"><div><p class="eyebrow">INCIDENT QUEUE</p><h2>Threat alerts</h2></div><span class="badge red" id="alertQueueCount">0 active</span></div>
+          <div class="alerts-feed" id="alertsFeed"><p class="no-data">Loading alert history…</p></div>
+        </article>
+
+        <article class="card">
+          <div class="card-header"><div><p class="eyebrow">EARLY WARNING</p><h2>Attack prediction</h2></div><span class="badge">Heuristic window</span></div>
+          <p class="card-description">Prediction is based on recent flow records submitted to this dashboard, not live packet capture.</p>
+          <div class="prediction-status low" id="predictionStatus">
+            <div class="pred-icon">—</div><div class="pred-text"><strong>Awaiting telemetry</strong><span>Submit flow records to build the window</span></div><div class="pred-score" id="predScore">0%</div>
+          </div>
+          <div class="pred-reasons" id="predReasons"><p>No prediction data yet.</p></div>
+        </article>
+
+        <article class="card">
+          <div class="card-header"><div><p class="eyebrow">ASSET INVENTORY</p><h2>Device status</h2></div><span class="badge" id="deviceCount">0 devices</span></div>
+          <div class="devices-list" id="devicesList"><p class="no-data">Loading devices…</p></div>
+        </article>
+
+        <article class="card">
+          <div class="card-header"><div><p class="eyebrow">LEGACY RECORDS</p><h2>Recorded block entries</h2></div><span class="badge" id="blockedCount">0</span></div>
+          <p class="card-description">These are saved records only. SecureX does not configure a firewall or block network traffic.</p>
+          <div class="blocked-list" id="blockedList"><p class="no-data">No records</p></div>
+        </article>
+
+        <article class="card safe-mode-card">
+          <span class="safe-icon">✓</span><div><h2>Passive mode is enforced</h2><p>No automatic IP blocking or background traffic simulation.</p></div>
+        </article>
+      </div>
+    </section>
+    <footer class="footer"><span>OT SecureX <span class="version">v1.0.0</span></span><span>Local, authenticated SOC prototype</span><span id="footerTime"></span></footer>
+  </main>
+
+  <script src="/dashboard/js/api.js"></script>
+  <script src="/dashboard/js/charts.js"></script>
+  <script src="/dashboard/js/alerts.js"></script>
+  <script src="/dashboard/js/devices.js"></script>
+  <script src="/dashboard/js/main.js"></script>
+</body>
+</html>
