@@ -1,0 +1,1569 @@
+{
+  "alerts": [
+    {
+      "alert_id": "96FEE570",
+      "ip_address": "10.0.0.234",
+      "attack_type": "DDoS Attack",
+      "severity": "critical",
+      "risk_score": 53,
+      "reasons": [
+        "\u26a1 Abnormally high request count (1813 requests) \u2014 possible DDoS attack",
+        "\ud83d\udce6 Unusually small packet size (75 bytes) \u2014 possible network flooding or scan",
+        "\ud83c\udf10 Traffic from suspicious IP range (10.0.0.234) \u2014 unknown or external source"
+      ],
+      "action_taken": "BLOCK",
+      "summary": "\ud83d\udea8 DDoS Attack detected! Severity: CRITICAL. Immediate review recommended.",
+      "status": "active",
+      "timestamp": "2026-03-21T19:41:02.692405",
+      "resolved_at": null
+    },
+    {
+      "alert_id": "2BBC5060",
+      "ip_address": "10.0.0.232",
+      "attack_type": "DDoS Attack",
+      "severity": "critical",
+      "risk_score": 54,
+      "reasons": [
+        "\u26a1 Abnormally high request count (1390 requests) \u2014 possible DDoS attack",
+        "\ud83d\udce6 Unusually small packet size (61 bytes) \u2014 possible network flooding or scan",
+        "\ud83c\udf10 Traffic from suspicious IP range (10.0.0.232) \u2014 unknown or external source"
+      ],
+      "action_taken": "BLOCK",
+      "summary": "\ud83d\udea8 DDoS Attack detected! Severity: CRITICAL. Immediate review recommended.",
+      "status": "active",
+      "timestamp": "2026-03-21T19:41:00.019448",
+      "resolved_at": null
+    },
+    {
+      "alert_id": "79D03F74",
+      "ip_address": "10.0.0.124",
+      "attack_type": "DDoS Attack",
+      "severity": "critical",
+      "risk_score": 55,
+      "reasons": [
+        "\u26a1 Abnormally high request count (1312 requests) \u2014 possible DDoS attack",
+        "\ud83d\udce6 Unusually small packet size (82 bytes) \u2014 possible network flooding or scan",
+        "\ud83c\udf10 Traffic from suspicious IP range (10.0.0.124) \u2014 unknown or external source"
+      ],
+      "action_taken": "BLOCK",
+      "summary": "\ud83d\udea8 DDoS Attack detected! Severity: CRITICAL. Immediate review recommended.",
+      "status": "active",
+      "timestamp": "2026-03-21T19:40:57.093657",
+      "resolved_at": null
+    },
+    {
+      "alert_id": "2CCB3E29",
+      "ip_address": "10.0.0.226",
+      "attack_type": "DDoS Attack",
+      "severity": "critical",
+      "risk_score": 50,
+      "reasons": [
+        "\u26a1 Abnormally high request count (1537 requests) \u2014 possible DDoS attack",
+        "\ud83d\udce6 Unusually small packet size (91 bytes) \u2014 possible network flooding or scan",
+        "\ud83c\udf10 Traffic from suspicious IP range (10.0.0.226) \u2014 unknown or external source"
+      ],
+      "action_taken": "BLOCK",
+      "summary": "\ud83d\udea8 DDoS Attack detected! Severity: CRITICAL. Immediate review recommended.",
+      "status": "active",
+      "timestamp": "2026-03-18T13:03:19.080476",
+      "resolved_at": null
+    },
+    {
+      "alert_id": "BD9F821D",
+      "ip_address": "192.168.1.20",
+      "attack_type": "Normal Traffic",
+      "severity": "high",
+      "risk_score": 50,
+      "reasons": [],
+      "action_taken": "ALREADY_BLOCKED",
+      "summary": "\ud83d\udea8 Normal Traffic detected! Severity: HIGH. Immediate review recommended.",
+      "status": "active",
+      "timestamp": "2026-03-18T13:00:20.646958",
+      "resolved_at": null
+    },
+    {
+      "alert_id": "E6571D7B",
+      "ip_address": "192.168.1.20",
+      "attack_type": "Normal Traffic",
+      "severity": "high",
+      "risk_score": 52,
+      "reasons": [],
+      "action_taken": "ALREADY_BLOCKED",
+      "summary": "\ud83d\udea8 Normal Traffic detected! Severity: HIGH. Immediate review recommended.",
+      "status": "active",
+      "timestamp": "2026-03-18T13:00:06.652822",
+      "resolved_at": null
+    },
+    {
+      "alert_id": "375BECB7",
+      "ip_address": "10.0.0.89",
+      "attack_type": "DDoS Attack",
+      "severity": "critical",
+      "risk_score": 52,
+      "reasons": [
+        "\u26a1 Abnormally high request count (1333 requests) \u2014 possible DDoS attack",
+        "\ud83d\udce6 Unusually small packet size (85 bytes) \u2014 possible network flooding or scan",
+        "\ud83c\udf10 Traffic from suspicious IP range (10.0.0.89) \u2014 unknown or external source"
+      ],
+      "action_taken": "BLOCK",
+      "summary": "\ud83d\udea8 DDoS Attack detected! Severity: CRITICAL. Immediate review recommended.",
+      "status": "active",
+      "timestamp": "2026-03-18T13:00:04.676760",
+      "resolved_at": null
+    },
+    {
+      "alert_id": "25024DD1",
+      "ip_address": "172.16.0.127",
+      "attack_type": "Brute Force Attack",
+      "severity": "high",
+      "risk_score": 61,
+      "reasons": [
+        "\ud83d\udd10 Multiple failed login attempts (13 tries) \u2014 possible brute force attack",
+        "\ud83c\udf10 Traffic from suspicious IP range (172.16.0.127) \u2014 unknown or external source"
+      ],
+      "action_taken": "BLOCK",
+      "summary": "\ud83d\udea8 Brute Force Attack detected! Severity: HIGH. Immediate review recommended.",
+      "status": "active",
+      "timestamp": "2026-03-18T12:59:54.309174",
+      "resolved_at": null
+    },
+    {
+      "alert_id": "6F3C7021",
+      "ip_address": "192.168.1.20",
+      "attack_type": "Normal Traffic",
+      "severity": "high",
+      "risk_score": 51,
+      "reasons": [],
+      "action_taken": "ALREADY_BLOCKED",
+      "summary": "\ud83d\udea8 Normal Traffic detected! Severity: HIGH. Immediate review recommended.",
+      "status": "active",
+      "timestamp": "2026-03-18T12:59:48.257360",
+      "resolved_at": null
+    },
+    {
+      "alert_id": "4A769D80",
+      "ip_address": "172.16.0.163",
+      "attack_type": "Brute Force Attack",
+      "severity": "high",
+      "risk_score": 59,
+      "reasons": [
+        "\ud83d\udd10 Multiple failed login attempts (10 tries) \u2014 possible brute force attack",
+        "\ud83c\udf10 Traffic from suspicious IP range (172.16.0.163) \u2014 unknown or external source"
+      ],
+      "action_taken": "BLOCK",
+      "summary": "\ud83d\udea8 Brute Force Attack detected! Severity: HIGH. Immediate review recommended.",
+      "status": "active",
+      "timestamp": "2026-03-18T12:59:44.009656",
+      "resolved_at": null
+    },
+    {
+      "alert_id": "DE4DC92C",
+      "ip_address": "172.16.0.124",
+      "attack_type": "Brute Force Attack",
+      "severity": "high",
+      "risk_score": 54,
+      "reasons": [
+        "\ud83d\udd10 Multiple failed login attempts (31 tries) \u2014 possible brute force attack",
+        "\ud83c\udf10 Traffic from suspicious IP range (172.16.0.124) \u2014 unknown or external source"
+      ],
+      "action_taken": "BLOCK",
+      "summary": "\ud83d\udea8 Brute Force Attack detected! Severity: HIGH. Immediate review recommended.",
+      "status": "active",
+      "timestamp": "2026-03-18T12:59:34.026420",
+      "resolved_at": null
+    },
+    {
+      "alert_id": "04CE1D49",
+      "ip_address": "172.16.0.82",
+      "attack_type": "Brute Force Attack",
+      "severity": "high",
+      "risk_score": 54,
+      "reasons": [
+        "\ud83d\udd10 Multiple failed login attempts (34 tries) \u2014 possible brute force attack",
+        "\ud83c\udf10 Traffic from suspicious IP range (172.16.0.82) \u2014 unknown or external source"
+      ],
+      "action_taken": "BLOCK",
+      "summary": "\ud83d\udea8 Brute Force Attack detected! Severity: HIGH. Immediate review recommended.",
+      "status": "active",
+      "timestamp": "2026-03-18T12:59:14.014882",
+      "resolved_at": null
+    },
+    {
+      "alert_id": "E1AC1789",
+      "ip_address": "172.16.0.59",
+      "attack_type": "Brute Force Attack",
+      "severity": "high",
+      "risk_score": 56,
+      "reasons": [
+        "\ud83d\udd10 Multiple failed login attempts (19 tries) \u2014 possible brute force attack",
+        "\ud83c\udf10 Traffic from suspicious IP range (172.16.0.59) \u2014 unknown or external source"
+      ],
+      "action_taken": "BLOCK",
+      "summary": "\ud83d\udea8 Brute Force Attack detected! Severity: HIGH. Immediate review recommended.",
+      "status": "active",
+      "timestamp": "2026-03-18T12:59:04.021928",
+      "resolved_at": null
+    },
+    {
+      "alert_id": "1C3595B1",
+      "ip_address": "10.0.0.140",
+      "attack_type": "DDoS Attack",
+      "severity": "critical",
+      "risk_score": 51,
+      "reasons": [
+        "\u26a1 Abnormally high request count (1599 requests) \u2014 possible DDoS attack",
+        "\ud83d\udce6 Unusually small packet size (67 bytes) \u2014 possible network flooding or scan",
+        "\ud83c\udf10 Traffic from suspicious IP range (10.0.0.140) \u2014 unknown or external source"
+      ],
+      "action_taken": "BLOCK",
+      "summary": "\ud83d\udea8 DDoS Attack detected! Severity: CRITICAL. Immediate review recommended.",
+      "status": "active",
+      "timestamp": "2026-03-18T12:58:54.004879",
+      "resolved_at": null
+    },
+    {
+      "alert_id": "42983D20",
+      "ip_address": "192.168.1.10",
+      "attack_type": "Normal Traffic",
+      "severity": "high",
+      "risk_score": 50,
+      "reasons": [],
+      "action_taken": "ALREADY_BLOCKED",
+      "summary": "\ud83d\udea8 Normal Traffic detected! Severity: HIGH. Immediate review recommended.",
+      "status": "active",
+      "timestamp": "2026-03-18T12:58:38.012083",
+      "resolved_at": null
+    },
+    {
+      "alert_id": "FEF2338E",
+      "ip_address": "172.16.0.151",
+      "attack_type": "Brute Force Attack",
+      "severity": "high",
+      "risk_score": 58,
+      "reasons": [
+        "\ud83d\udd10 Multiple failed login attempts (43 tries) \u2014 possible brute force attack",
+        "\ud83c\udf10 Traffic from suspicious IP range (172.16.0.151) \u2014 unknown or external source"
+      ],
+      "action_taken": "BLOCK",
+      "summary": "\ud83d\udea8 Brute Force Attack detected! Severity: HIGH. Immediate review recommended.",
+      "status": "active",
+      "timestamp": "2026-03-18T12:58:34.021662",
+      "resolved_at": null
+    },
+    {
+      "alert_id": "73E7B4BC",
+      "ip_address": "172.16.0.131",
+      "attack_type": "Brute Force Attack",
+      "severity": "high",
+      "risk_score": 58,
+      "reasons": [
+        "\ud83d\udd10 Multiple failed login attempts (10 tries) \u2014 possible brute force attack",
+        "\ud83c\udf10 Traffic from suspicious IP range (172.16.0.131) \u2014 unknown or external source"
+      ],
+      "action_taken": "BLOCK",
+      "summary": "\ud83d\udea8 Brute Force Attack detected! Severity: HIGH. Immediate review recommended.",
+      "status": "active",
+      "timestamp": "2026-03-18T12:58:24.263386",
+      "resolved_at": null
+    },
+    {
+      "alert_id": "7CB05C3F",
+      "ip_address": "172.16.0.164",
+      "attack_type": "Brute Force Attack",
+      "severity": "high",
+      "risk_score": 53,
+      "reasons": [
+        "\ud83d\udd10 Multiple failed login attempts (19 tries) \u2014 possible brute force attack",
+        "\ud83c\udf10 Traffic from suspicious IP range (172.16.0.164) \u2014 unknown or external source"
+      ],
+      "action_taken": "BLOCK",
+      "summary": "\ud83d\udea8 Brute Force Attack detected! Severity: HIGH. Immediate review recommended.",
+      "status": "active",
+      "timestamp": "2026-03-18T12:58:14.012665",
+      "resolved_at": null
+    },
+    {
+      "alert_id": "5FE526DC",
+      "ip_address": "172.16.0.102",
+      "attack_type": "Brute Force Attack",
+      "severity": "high",
+      "risk_score": 56,
+      "reasons": [
+        "\ud83d\udd10 Multiple failed login attempts (32 tries) \u2014 possible brute force attack",
+        "\ud83c\udf10 Traffic from suspicious IP range (172.16.0.102) \u2014 unknown or external source"
+      ],
+      "action_taken": "BLOCK",
+      "summary": "\ud83d\udea8 Brute Force Attack detected! Severity: HIGH. Immediate review recommended.",
+      "status": "active",
+      "timestamp": "2026-03-18T12:58:04.021702",
+      "resolved_at": null
+    },
+    {
+      "alert_id": "4D4D48AF",
+      "ip_address": "192.168.1.20",
+      "attack_type": "Normal Traffic",
+      "severity": "high",
+      "risk_score": 51,
+      "reasons": [],
+      "action_taken": "ALREADY_BLOCKED",
+      "summary": "\ud83d\udea8 Normal Traffic detected! Severity: HIGH. Immediate review recommended.",
+      "status": "active",
+      "timestamp": "2026-03-18T12:58:02.014804",
+      "resolved_at": null
+    },
+    {
+      "alert_id": "395551D3",
+      "ip_address": "10.0.0.33",
+      "attack_type": "DDoS Attack",
+      "severity": "critical",
+      "risk_score": 51,
+      "reasons": [
+        "\u26a1 Abnormally high request count (1552 requests) \u2014 possible DDoS attack",
+        "\ud83d\udce6 Unusually small packet size (57 bytes) \u2014 possible network flooding or scan",
+        "\ud83c\udf10 Traffic from suspicious IP range (10.0.0.33) \u2014 unknown or external source"
+      ],
+      "action_taken": "ALREADY_BLOCKED",
+      "summary": "\ud83d\udea8 DDoS Attack detected! Severity: CRITICAL. Immediate review recommended.",
+      "status": "active",
+      "timestamp": "2026-03-18T12:57:54.016130",
+      "resolved_at": null
+    },
+    {
+      "alert_id": "98DA67FA",
+      "ip_address": "10.0.0.34",
+      "attack_type": "DDoS Attack",
+      "severity": "critical",
+      "risk_score": 57,
+      "reasons": [
+        "\u26a1 Abnormally high request count (1533 requests) \u2014 possible DDoS attack",
+        "\ud83d\udce6 Unusually small packet size (48 bytes) \u2014 possible network flooding or scan",
+        "\ud83c\udf10 Traffic from suspicious IP range (10.0.0.34) \u2014 unknown or external source"
+      ],
+      "action_taken": "BLOCK",
+      "summary": "\ud83d\udea8 DDoS Attack detected! Severity: CRITICAL. Immediate review recommended.",
+      "status": "active",
+      "timestamp": "2026-03-18T12:57:44.007222",
+      "resolved_at": null
+    },
+    {
+      "alert_id": "AB1FC68F",
+      "ip_address": "10.0.0.115",
+      "attack_type": "DDoS Attack",
+      "severity": "critical",
+      "risk_score": 56,
+      "reasons": [
+        "\u26a1 Abnormally high request count (1845 requests) \u2014 possible DDoS attack",
+        "\ud83d\udce6 Unusually small packet size (56 bytes) \u2014 possible network flooding or scan",
+        "\ud83c\udf10 Traffic from suspicious IP range (10.0.0.115) \u2014 unknown or external source"
+      ],
+      "action_taken": "BLOCK",
+      "summary": "\ud83d\udea8 DDoS Attack detected! Severity: CRITICAL. Immediate review recommended.",
+      "status": "active",
+      "timestamp": "2026-03-18T12:57:34.023506",
+      "resolved_at": null
+    },
+    {
+      "alert_id": "EF02BB48",
+      "ip_address": "192.168.1.11",
+      "attack_type": "Normal Traffic",
+      "severity": "high",
+      "risk_score": 51,
+      "reasons": [],
+      "action_taken": "ALREADY_BLOCKED",
+      "summary": "\ud83d\udea8 Normal Traffic detected! Severity: HIGH. Immediate review recommended.",
+      "status": "active",
+      "timestamp": "2026-03-18T12:57:26.012150",
+      "resolved_at": null
+    },
+    {
+      "alert_id": "9409D65C",
+      "ip_address": "192.168.1.20",
+      "attack_type": "Normal Traffic",
+      "severity": "high",
+      "risk_score": 52,
+      "reasons": [],
+      "action_taken": "ALREADY_BLOCKED",
+      "summary": "\ud83d\udea8 Normal Traffic detected! Severity: HIGH. Immediate review recommended.",
+      "status": "active",
+      "timestamp": "2026-03-18T12:57:22.013190",
+      "resolved_at": null
+    },
+    {
+      "alert_id": "9E46C01B",
+      "ip_address": "10.0.0.96",
+      "attack_type": "DDoS Attack",
+      "severity": "critical",
+      "risk_score": 50,
+      "reasons": [
+        "\u26a1 Abnormally high request count (1372 requests) \u2014 possible DDoS attack",
+        "\ud83d\udce6 Unusually small packet size (76 bytes) \u2014 possible network flooding or scan",
+        "\ud83c\udf10 Traffic from suspicious IP range (10.0.0.96) \u2014 unknown or external source"
+      ],
+      "action_taken": "BLOCK",
+      "summary": "\ud83d\udea8 DDoS Attack detected! Severity: CRITICAL. Immediate review recommended.",
+      "status": "active",
+      "timestamp": "2026-03-18T12:57:04.016523",
+      "resolved_at": null
+    },
+    {
+      "alert_id": "1A67462F",
+      "ip_address": "192.168.1.11",
+      "attack_type": "Normal Traffic",
+      "severity": "high",
+      "risk_score": 53,
+      "reasons": [],
+      "action_taken": "ALREADY_BLOCKED",
+      "summary": "\ud83d\udea8 Normal Traffic detected! Severity: HIGH. Immediate review recommended.",
+      "status": "active",
+      "timestamp": "2026-03-18T12:57:01.996597",
+      "resolved_at": null
+    },
+    {
+      "alert_id": "04E66B11",
+      "ip_address": "172.16.0.114",
+      "attack_type": "Brute Force Attack",
+      "severity": "critical",
+      "risk_score": 54,
+      "reasons": [
+        "\ud83d\udd10 Multiple failed login attempts (38 tries) \u2014 possible brute force attack",
+        "\ud83d\udce6 Unusually small packet size (120 bytes) \u2014 possible network flooding or scan",
+        "\ud83c\udf10 Traffic from suspicious IP range (172.16.0.114) \u2014 unknown or external source"
+      ],
+      "action_taken": "BLOCK",
+      "summary": "\ud83d\udea8 Brute Force Attack detected! Severity: CRITICAL. Immediate review recommended.",
+      "status": "active",
+      "timestamp": "2026-03-18T12:56:54.658959",
+      "resolved_at": null
+    },
+    {
+      "alert_id": "BC868242",
+      "ip_address": "192.168.1.11",
+      "attack_type": "Normal Traffic",
+      "severity": "high",
+      "risk_score": 51,
+      "reasons": [],
+      "action_taken": "ALREADY_BLOCKED",
+      "summary": "\ud83d\udea8 Normal Traffic detected! Severity: HIGH. Immediate review recommended.",
+      "status": "active",
+      "timestamp": "2026-03-18T12:56:48.654867",
+      "resolved_at": null
+    },
+    {
+      "alert_id": "CF14D3B9",
+      "ip_address": "10.0.0.39",
+      "attack_type": "DDoS Attack",
+      "severity": "critical",
+      "risk_score": 50,
+      "reasons": [
+        "\u26a1 Abnormally high request count (1180 requests) \u2014 possible DDoS attack",
+        "\ud83d\udce6 Unusually small packet size (65 bytes) \u2014 possible network flooding or scan",
+        "\ud83c\udf10 Traffic from suspicious IP range (10.0.0.39) \u2014 unknown or external source"
+      ],
+      "action_taken": "ALREADY_BLOCKED",
+      "summary": "\ud83d\udea8 DDoS Attack detected! Severity: CRITICAL. Immediate review recommended.",
+      "status": "active",
+      "timestamp": "2026-03-18T12:56:44.664577",
+      "resolved_at": null
+    },
+    {
+      "alert_id": "E4227349",
+      "ip_address": "172.16.0.209",
+      "attack_type": "Brute Force Attack",
+      "severity": "high",
+      "risk_score": 55,
+      "reasons": [
+        "\ud83d\udd10 Multiple failed login attempts (44 tries) \u2014 possible brute force attack",
+        "\ud83c\udf10 Traffic from suspicious IP range (172.16.0.209) \u2014 unknown or external source"
+      ],
+      "action_taken": "BLOCK",
+      "summary": "\ud83d\udea8 Brute Force Attack detected! Severity: HIGH. Immediate review recommended.",
+      "status": "active",
+      "timestamp": "2026-03-18T12:56:34.902035",
+      "resolved_at": null
+    },
+    {
+      "alert_id": "CA3BD83F",
+      "ip_address": "172.16.0.227",
+      "attack_type": "Brute Force Attack",
+      "severity": "critical",
+      "risk_score": 59,
+      "reasons": [
+        "\ud83d\udd10 Multiple failed login attempts (31 tries) \u2014 possible brute force attack",
+        "\ud83d\udce6 Unusually small packet size (130 bytes) \u2014 possible network flooding or scan",
+        "\ud83c\udf10 Traffic from suspicious IP range (172.16.0.227) \u2014 unknown or external source"
+      ],
+      "action_taken": "ALREADY_BLOCKED",
+      "summary": "\ud83d\udea8 Brute Force Attack detected! Severity: CRITICAL. Immediate review recommended.",
+      "status": "active",
+      "timestamp": "2026-03-18T12:56:34.006691",
+      "resolved_at": null
+    },
+    {
+      "alert_id": "30FD35D4",
+      "ip_address": "172.16.0.89",
+      "attack_type": "Brute Force Attack",
+      "severity": "high",
+      "risk_score": 59,
+      "reasons": [
+        "\ud83d\udd10 Multiple failed login attempts (35 tries) \u2014 possible brute force attack",
+        "\ud83c\udf10 Traffic from suspicious IP range (172.16.0.89) \u2014 unknown or external source"
+      ],
+      "action_taken": "BLOCK",
+      "summary": "\ud83d\udea8 Brute Force Attack detected! Severity: HIGH. Immediate review recommended.",
+      "status": "active",
+      "timestamp": "2026-03-18T12:56:24.659850",
+      "resolved_at": null
+    },
+    {
+      "alert_id": "B20CB369",
+      "ip_address": "172.16.0.226",
+      "attack_type": "Brute Force Attack",
+      "severity": "critical",
+      "risk_score": 56,
+      "reasons": [
+        "\ud83d\udd10 Multiple failed login attempts (15 tries) \u2014 possible brute force attack",
+        "\ud83d\udce6 Unusually small packet size (126 bytes) \u2014 possible network flooding or scan",
+        "\ud83c\udf10 Traffic from suspicious IP range (172.16.0.226) \u2014 unknown or external source"
+      ],
+      "action_taken": "BLOCK",
+      "summary": "\ud83d\udea8 Brute Force Attack detected! Severity: CRITICAL. Immediate review recommended.",
+      "status": "active",
+      "timestamp": "2026-03-18T12:56:24.024798",
+      "resolved_at": null
+    },
+    {
+      "alert_id": "20F6991D",
+      "ip_address": "10.0.0.182",
+      "attack_type": "DDoS Attack",
+      "severity": "critical",
+      "risk_score": 53,
+      "reasons": [
+        "\u26a1 Abnormally high request count (1672 requests) \u2014 possible DDoS attack",
+        "\ud83d\udce6 Unusually small packet size (64 bytes) \u2014 possible network flooding or scan",
+        "\ud83c\udf10 Traffic from suspicious IP range (10.0.0.182) \u2014 unknown or external source"
+      ],
+      "action_taken": "BLOCK",
+      "summary": "\ud83d\udea8 DDoS Attack detected! Severity: CRITICAL. Immediate review recommended.",
+      "status": "active",
+      "timestamp": "2026-03-18T12:56:14.664310",
+      "resolved_at": null
+    },
+    {
+      "alert_id": "2727BD84",
+      "ip_address": "10.0.0.111",
+      "attack_type": "DDoS Attack",
+      "severity": "critical",
+      "risk_score": 54,
+      "reasons": [
+        "\u26a1 Abnormally high request count (1459 requests) \u2014 possible DDoS attack",
+        "\ud83d\udce6 Unusually small packet size (48 bytes) \u2014 possible network flooding or scan",
+        "\ud83c\udf10 Traffic from suspicious IP range (10.0.0.111) \u2014 unknown or external source"
+      ],
+      "action_taken": "BLOCK",
+      "summary": "\ud83d\udea8 DDoS Attack detected! Severity: CRITICAL. Immediate review recommended.",
+      "status": "active",
+      "timestamp": "2026-03-18T12:56:14.013182",
+      "resolved_at": null
+    },
+    {
+      "alert_id": "69EBDE9A",
+      "ip_address": "192.168.1.10",
+      "attack_type": "Normal Traffic",
+      "severity": "high",
+      "risk_score": 50,
+      "reasons": [],
+      "action_taken": "ALREADY_BLOCKED",
+      "summary": "\ud83d\udea8 Normal Traffic detected! Severity: HIGH. Immediate review recommended.",
+      "status": "active",
+      "timestamp": "2026-03-18T12:56:07.999617",
+      "resolved_at": null
+    },
+    {
+      "alert_id": "45A0BB2E",
+      "ip_address": "10.0.0.87",
+      "attack_type": "DDoS Attack",
+      "severity": "critical",
+      "risk_score": 50,
+      "reasons": [
+        "\u26a1 Abnormally high request count (545 requests) \u2014 possible DDoS attack",
+        "\ud83d\udce6 Unusually small packet size (82 bytes) \u2014 possible network flooding or scan",
+        "\ud83c\udf10 Traffic from suspicious IP range (10.0.0.87) \u2014 unknown or external source"
+      ],
+      "action_taken": "BLOCK",
+      "summary": "\ud83d\udea8 DDoS Attack detected! Severity: CRITICAL. Immediate review recommended.",
+      "status": "active",
+      "timestamp": "2026-03-18T12:45:24.654362",
+      "resolved_at": null
+    },
+    {
+      "alert_id": "83471781",
+      "ip_address": "172.16.0.186",
+      "attack_type": "Brute Force Attack",
+      "severity": "high",
+      "risk_score": 53,
+      "reasons": [
+        "\ud83d\udd10 Multiple failed login attempts (17 tries) \u2014 possible brute force attack",
+        "\ud83c\udf10 Traffic from suspicious IP range (172.16.0.186) \u2014 unknown or external source"
+      ],
+      "action_taken": "BLOCK",
+      "summary": "\ud83d\udea8 Brute Force Attack detected! Severity: HIGH. Immediate review recommended.",
+      "status": "active",
+      "timestamp": "2026-03-18T12:45:14.641761",
+      "resolved_at": null
+    },
+    {
+      "alert_id": "29D61E65",
+      "ip_address": "192.168.1.10",
+      "attack_type": "Normal Traffic",
+      "severity": "high",
+      "risk_score": 51,
+      "reasons": [],
+      "action_taken": "ALREADY_BLOCKED",
+      "summary": "\ud83d\udea8 Normal Traffic detected! Severity: HIGH. Immediate review recommended.",
+      "status": "active",
+      "timestamp": "2026-03-18T12:45:02.635789",
+      "resolved_at": null
+    },
+    {
+      "alert_id": "DFF78122",
+      "ip_address": "10.0.0.6",
+      "attack_type": "DDoS Attack",
+      "severity": "critical",
+      "risk_score": 59,
+      "reasons": [
+        "\u26a1 Abnormally high request count (1920 requests) \u2014 possible DDoS attack",
+        "\ud83d\udce6 Unusually small packet size (55 bytes) \u2014 possible network flooding or scan",
+        "\ud83c\udf10 Traffic from suspicious IP range (10.0.0.6) \u2014 unknown or external source"
+      ],
+      "action_taken": "BLOCK",
+      "summary": "\ud83d\udea8 DDoS Attack detected! Severity: CRITICAL. Immediate review recommended.",
+      "status": "active",
+      "timestamp": "2026-03-18T12:44:44.655221",
+      "resolved_at": null
+    },
+    {
+      "alert_id": "2E018DA2",
+      "ip_address": "172.16.0.241",
+      "attack_type": "Brute Force Attack",
+      "severity": "high",
+      "risk_score": 52,
+      "reasons": [
+        "\ud83d\udd10 Multiple failed login attempts (23 tries) \u2014 possible brute force attack",
+        "\ud83c\udf10 Traffic from suspicious IP range (172.16.0.241) \u2014 unknown or external source"
+      ],
+      "action_taken": "BLOCK",
+      "summary": "\ud83d\udea8 Brute Force Attack detected! Severity: HIGH. Immediate review recommended.",
+      "status": "active",
+      "timestamp": "2026-03-18T12:44:34.923885",
+      "resolved_at": null
+    },
+    {
+      "alert_id": "C7061DD2",
+      "ip_address": "192.168.1.20",
+      "attack_type": "Normal Traffic",
+      "severity": "high",
+      "risk_score": 53,
+      "reasons": [],
+      "action_taken": "ALREADY_BLOCKED",
+      "summary": "\ud83d\udea8 Normal Traffic detected! Severity: HIGH. Immediate review recommended.",
+      "status": "active",
+      "timestamp": "2026-03-18T12:44:02.616831",
+      "resolved_at": null
+    },
+    {
+      "alert_id": "64A21E6F",
+      "ip_address": "172.16.0.116",
+      "attack_type": "Brute Force Attack",
+      "severity": "critical",
+      "risk_score": 61,
+      "reasons": [
+        "\ud83d\udd10 Multiple failed login attempts (46 tries) \u2014 possible brute force attack",
+        "\ud83d\udce6 Unusually small packet size (108 bytes) \u2014 possible network flooding or scan",
+        "\ud83c\udf10 Traffic from suspicious IP range (172.16.0.116) \u2014 unknown or external source"
+      ],
+      "action_taken": "BLOCK",
+      "summary": "\ud83d\udea8 Brute Force Attack detected! Severity: CRITICAL. Immediate review recommended.",
+      "status": "active",
+      "timestamp": "2026-03-18T12:43:44.612901",
+      "resolved_at": null
+    },
+    {
+      "alert_id": "B5D9E52C",
+      "ip_address": "172.16.0.73",
+      "attack_type": "Brute Force Attack",
+      "severity": "high",
+      "risk_score": 60,
+      "reasons": [
+        "\ud83d\udd10 Multiple failed login attempts (29 tries) \u2014 possible brute force attack",
+        "\ud83c\udf10 Traffic from suspicious IP range (172.16.0.73) \u2014 unknown or external source"
+      ],
+      "action_taken": "BLOCK",
+      "summary": "\ud83d\udea8 Brute Force Attack detected! Severity: HIGH. Immediate review recommended.",
+      "status": "active",
+      "timestamp": "2026-03-18T12:43:14.608977",
+      "resolved_at": null
+    },
+    {
+      "alert_id": "1E4F8D39",
+      "ip_address": "192.168.1.10",
+      "attack_type": "Normal Traffic",
+      "severity": "high",
+      "risk_score": 50,
+      "reasons": [],
+      "action_taken": "ALREADY_BLOCKED",
+      "summary": "\ud83d\udea8 Normal Traffic detected! Severity: HIGH. Immediate review recommended.",
+      "status": "active",
+      "timestamp": "2026-03-18T12:43:06.862111",
+      "resolved_at": null
+    },
+    {
+      "alert_id": "FBC69597",
+      "ip_address": "172.16.0.193",
+      "attack_type": "Brute Force Attack",
+      "severity": "high",
+      "risk_score": 60,
+      "reasons": [
+        "\ud83d\udd10 Multiple failed login attempts (31 tries) \u2014 possible brute force attack",
+        "\ud83c\udf10 Traffic from suspicious IP range (172.16.0.193) \u2014 unknown or external source"
+      ],
+      "action_taken": "BLOCK",
+      "summary": "\ud83d\udea8 Brute Force Attack detected! Severity: HIGH. Immediate review recommended.",
+      "status": "active",
+      "timestamp": "2026-03-18T12:43:04.620357",
+      "resolved_at": null
+    },
+    {
+      "alert_id": "61462379",
+      "ip_address": "192.168.1.10",
+      "attack_type": "Normal Traffic",
+      "severity": "high",
+      "risk_score": 50,
+      "reasons": [],
+      "action_taken": "ALREADY_BLOCKED",
+      "summary": "\ud83d\udea8 Normal Traffic detected! Severity: HIGH. Immediate review recommended.",
+      "status": "active",
+      "timestamp": "2026-03-18T12:43:02.607203",
+      "resolved_at": null
+    },
+    {
+      "alert_id": "02118DB0",
+      "ip_address": "172.16.0.95",
+      "attack_type": "Brute Force Attack",
+      "severity": "high",
+      "risk_score": 56,
+      "reasons": [
+        "\ud83d\udd10 Multiple failed login attempts (34 tries) \u2014 possible brute force attack",
+        "\ud83c\udf10 Traffic from suspicious IP range (172.16.0.95) \u2014 unknown or external source"
+      ],
+      "action_taken": "BLOCK",
+      "summary": "\ud83d\udea8 Brute Force Attack detected! Severity: HIGH. Immediate review recommended.",
+      "status": "active",
+      "timestamp": "2026-03-18T12:42:54.625981",
+      "resolved_at": null
+    },
+    {
+      "alert_id": "670C046A",
+      "ip_address": "172.16.0.159",
+      "attack_type": "Brute Force Attack",
+      "severity": "high",
+      "risk_score": 54,
+      "reasons": [
+        "\ud83d\udd10 Multiple failed login attempts (22 tries) \u2014 possible brute force attack",
+        "\ud83c\udf10 Traffic from suspicious IP range (172.16.0.159) \u2014 unknown or external source"
+      ],
+      "action_taken": "ALREADY_BLOCKED",
+      "summary": "\ud83d\udea8 Brute Force Attack detected! Severity: HIGH. Immediate review recommended.",
+      "status": "active",
+      "timestamp": "2026-03-18T12:42:53.913324",
+      "resolved_at": null
+    },
+    {
+      "alert_id": "60AC5CC2",
+      "ip_address": "10.0.0.33",
+      "attack_type": "DDoS Attack",
+      "severity": "critical",
+      "risk_score": 52,
+      "reasons": [
+        "\u26a1 Abnormally high request count (1741 requests) \u2014 possible DDoS attack",
+        "\ud83d\udce6 Unusually small packet size (63 bytes) \u2014 possible network flooding or scan",
+        "\ud83c\udf10 Traffic from suspicious IP range (10.0.0.33) \u2014 unknown or external source"
+      ],
+      "action_taken": "BLOCK",
+      "summary": "\ud83d\udea8 DDoS Attack detected! Severity: CRITICAL. Immediate review recommended.",
+      "status": "active",
+      "timestamp": "2026-03-18T12:42:44.616023",
+      "resolved_at": null
+    },
+    {
+      "alert_id": "E1D55E1A",
+      "ip_address": "172.16.0.81",
+      "attack_type": "Brute Force Attack",
+      "severity": "high",
+      "risk_score": 53,
+      "reasons": [
+        "\ud83d\udd10 Multiple failed login attempts (22 tries) \u2014 possible brute force attack",
+        "\ud83c\udf10 Traffic from suspicious IP range (172.16.0.81) \u2014 unknown or external source"
+      ],
+      "action_taken": "BLOCK",
+      "summary": "\ud83d\udea8 Brute Force Attack detected! Severity: HIGH. Immediate review recommended.",
+      "status": "active",
+      "timestamp": "2026-03-18T12:42:34.622395",
+      "resolved_at": null
+    },
+    {
+      "alert_id": "B88A873A",
+      "ip_address": "10.0.0.3",
+      "attack_type": "DDoS Attack",
+      "severity": "critical",
+      "risk_score": 56,
+      "reasons": [
+        "\u26a1 Abnormally high request count (1956 requests) \u2014 possible DDoS attack",
+        "\ud83d\udce6 Unusually small packet size (43 bytes) \u2014 possible network flooding or scan",
+        "\ud83c\udf10 Traffic from suspicious IP range (10.0.0.3) \u2014 unknown or external source"
+      ],
+      "action_taken": "BLOCK",
+      "summary": "\ud83d\udea8 DDoS Attack detected! Severity: CRITICAL. Immediate review recommended.",
+      "status": "active",
+      "timestamp": "2026-03-18T12:41:54.617411",
+      "resolved_at": null
+    },
+    {
+      "alert_id": "92F46594",
+      "ip_address": "192.168.1.20",
+      "attack_type": "Normal Traffic",
+      "severity": "high",
+      "risk_score": 52,
+      "reasons": [],
+      "action_taken": "ALREADY_BLOCKED",
+      "summary": "\ud83d\udea8 Normal Traffic detected! Severity: HIGH. Immediate review recommended.",
+      "status": "active",
+      "timestamp": "2026-03-18T12:41:46.667559",
+      "resolved_at": null
+    },
+    {
+      "alert_id": "16873DEC",
+      "ip_address": "172.16.0.187",
+      "attack_type": "Brute Force Attack",
+      "severity": "critical",
+      "risk_score": 53,
+      "reasons": [
+        "\ud83d\udd10 Multiple failed login attempts (12 tries) \u2014 possible brute force attack",
+        "\ud83d\udce6 Unusually small packet size (140 bytes) \u2014 possible network flooding or scan",
+        "\ud83c\udf10 Traffic from suspicious IP range (172.16.0.187) \u2014 unknown or external source"
+      ],
+      "action_taken": "BLOCK",
+      "summary": "\ud83d\udea8 Brute Force Attack detected! Severity: CRITICAL. Immediate review recommended.",
+      "status": "active",
+      "timestamp": "2026-03-18T12:41:44.609724",
+      "resolved_at": null
+    },
+    {
+      "alert_id": "D35902A5",
+      "ip_address": "10.0.0.193",
+      "attack_type": "DDoS Attack",
+      "severity": "critical",
+      "risk_score": 52,
+      "reasons": [
+        "\u26a1 Abnormally high request count (1088 requests) \u2014 possible DDoS attack",
+        "\ud83d\udce6 Unusually small packet size (76 bytes) \u2014 possible network flooding or scan",
+        "\ud83c\udf10 Traffic from suspicious IP range (10.0.0.193) \u2014 unknown or external source"
+      ],
+      "action_taken": "BLOCK",
+      "summary": "\ud83d\udea8 DDoS Attack detected! Severity: CRITICAL. Immediate review recommended.",
+      "status": "active",
+      "timestamp": "2026-03-18T12:41:34.620425",
+      "resolved_at": null
+    },
+    {
+      "alert_id": "C84E33D2",
+      "ip_address": "192.168.1.10",
+      "attack_type": "Normal Traffic",
+      "severity": "high",
+      "risk_score": 51,
+      "reasons": [],
+      "action_taken": "ALREADY_BLOCKED",
+      "summary": "\ud83d\udea8 Normal Traffic detected! Severity: HIGH. Immediate review recommended.",
+      "status": "active",
+      "timestamp": "2026-03-18T12:41:30.856759",
+      "resolved_at": null
+    },
+    {
+      "alert_id": "66961FCE",
+      "ip_address": "10.0.0.19",
+      "attack_type": "DDoS Attack",
+      "severity": "critical",
+      "risk_score": 50,
+      "reasons": [
+        "\u26a1 Abnormally high request count (1077 requests) \u2014 possible DDoS attack",
+        "\ud83d\udce6 Unusually small packet size (77 bytes) \u2014 possible network flooding or scan",
+        "\ud83c\udf10 Traffic from suspicious IP range (10.0.0.19) \u2014 unknown or external source"
+      ],
+      "action_taken": "BLOCK",
+      "summary": "\ud83d\udea8 DDoS Attack detected! Severity: CRITICAL. Immediate review recommended.",
+      "status": "active",
+      "timestamp": "2026-03-18T12:41:24.880892",
+      "resolved_at": null
+    },
+    {
+      "alert_id": "9B6562A3",
+      "ip_address": "192.168.1.20",
+      "attack_type": "Normal Traffic",
+      "severity": "high",
+      "risk_score": 50,
+      "reasons": [],
+      "action_taken": "ALREADY_BLOCKED",
+      "summary": "\ud83d\udea8 Normal Traffic detected! Severity: HIGH. Immediate review recommended.",
+      "status": "active",
+      "timestamp": "2026-03-18T12:41:08.616519",
+      "resolved_at": null
+    },
+    {
+      "alert_id": "3754B6E1",
+      "ip_address": "172.16.0.208",
+      "attack_type": "Brute Force Attack",
+      "severity": "critical",
+      "risk_score": 62,
+      "reasons": [
+        "\ud83d\udd10 Multiple failed login attempts (49 tries) \u2014 possible brute force attack",
+        "\ud83d\udce6 Unusually small packet size (115 bytes) \u2014 possible network flooding or scan",
+        "\ud83c\udf10 Traffic from suspicious IP range (172.16.0.208) \u2014 unknown or external source"
+      ],
+      "action_taken": "ALREADY_BLOCKED",
+      "summary": "\ud83d\udea8 Brute Force Attack detected! Severity: CRITICAL. Immediate review recommended.",
+      "status": "active",
+      "timestamp": "2026-03-18T12:41:04.612656",
+      "resolved_at": null
+    },
+    {
+      "alert_id": "04621DA8",
+      "ip_address": "10.0.0.39",
+      "attack_type": "DDoS Attack",
+      "severity": "critical",
+      "risk_score": 57,
+      "reasons": [
+        "\u26a1 Abnormally high request count (1987 requests) \u2014 possible DDoS attack",
+        "\ud83d\udce6 Unusually small packet size (48 bytes) \u2014 possible network flooding or scan",
+        "\ud83c\udf10 Traffic from suspicious IP range (10.0.0.39) \u2014 unknown or external source"
+      ],
+      "action_taken": "BLOCK",
+      "summary": "\ud83d\udea8 DDoS Attack detected! Severity: CRITICAL. Immediate review recommended.",
+      "status": "active",
+      "timestamp": "2026-03-18T12:40:54.609409",
+      "resolved_at": null
+    },
+    {
+      "alert_id": "45D53930",
+      "ip_address": "192.168.1.10",
+      "attack_type": "Normal Traffic",
+      "severity": "high",
+      "risk_score": 51,
+      "reasons": [],
+      "action_taken": "ALREADY_BLOCKED",
+      "summary": "\ud83d\udea8 Normal Traffic detected! Severity: HIGH. Immediate review recommended.",
+      "status": "active",
+      "timestamp": "2026-03-18T12:40:38.601819",
+      "resolved_at": null
+    },
+    {
+      "alert_id": "B4DAA447",
+      "ip_address": "172.16.0.86",
+      "attack_type": "Brute Force Attack",
+      "severity": "high",
+      "risk_score": 50,
+      "reasons": [
+        "\ud83d\udd10 Multiple failed login attempts (13 tries) \u2014 possible brute force attack",
+        "\ud83c\udf10 Traffic from suspicious IP range (172.16.0.86) \u2014 unknown or external source"
+      ],
+      "action_taken": "BLOCK",
+      "summary": "\ud83d\udea8 Brute Force Attack detected! Severity: HIGH. Immediate review recommended.",
+      "status": "active",
+      "timestamp": "2026-03-18T12:40:34.621191",
+      "resolved_at": null
+    },
+    {
+      "alert_id": "0546845D",
+      "ip_address": "10.0.0.20",
+      "attack_type": "DDoS Attack",
+      "severity": "critical",
+      "risk_score": 53,
+      "reasons": [
+        "\u26a1 Abnormally high request count (1673 requests) \u2014 possible DDoS attack",
+        "\ud83d\udce6 Unusually small packet size (54 bytes) \u2014 possible network flooding or scan",
+        "\ud83c\udf10 Traffic from suspicious IP range (10.0.0.20) \u2014 unknown or external source"
+      ],
+      "action_taken": "BLOCK",
+      "summary": "\ud83d\udea8 DDoS Attack detected! Severity: CRITICAL. Immediate review recommended.",
+      "status": "active",
+      "timestamp": "2026-03-18T12:40:24.882424",
+      "resolved_at": null
+    },
+    {
+      "alert_id": "2E7CA019",
+      "ip_address": "192.168.1.20",
+      "attack_type": "Normal Traffic",
+      "severity": "high",
+      "risk_score": 50,
+      "reasons": [],
+      "action_taken": "ALREADY_BLOCKED",
+      "summary": "\ud83d\udea8 Normal Traffic detected! Severity: HIGH. Immediate review recommended.",
+      "status": "active",
+      "timestamp": "2026-03-18T12:40:18.869902",
+      "resolved_at": null
+    },
+    {
+      "alert_id": "B1CFECD3",
+      "ip_address": "192.168.1.20",
+      "attack_type": "Normal Traffic",
+      "severity": "high",
+      "risk_score": 50,
+      "reasons": [],
+      "action_taken": "ALREADY_BLOCKED",
+      "summary": "\ud83d\udea8 Normal Traffic detected! Severity: HIGH. Immediate review recommended.",
+      "status": "active",
+      "timestamp": "2026-03-18T12:40:08.603155",
+      "resolved_at": null
+    },
+    {
+      "alert_id": "8B6E4C68",
+      "ip_address": "10.0.0.128",
+      "attack_type": "DDoS Attack",
+      "severity": "critical",
+      "risk_score": 54,
+      "reasons": [
+        "\u26a1 Abnormally high request count (1837 requests) \u2014 possible DDoS attack",
+        "\ud83d\udce6 Unusually small packet size (45 bytes) \u2014 possible network flooding or scan",
+        "\ud83c\udf10 Traffic from suspicious IP range (10.0.0.128) \u2014 unknown or external source"
+      ],
+      "action_taken": "BLOCK",
+      "summary": "\ud83d\udea8 DDoS Attack detected! Severity: CRITICAL. Immediate review recommended.",
+      "status": "active",
+      "timestamp": "2026-03-18T12:40:04.620053",
+      "resolved_at": null
+    },
+    {
+      "alert_id": "9D51F9FF",
+      "ip_address": "172.16.0.254",
+      "attack_type": "Brute Force Attack",
+      "severity": "critical",
+      "risk_score": 60,
+      "reasons": [
+        "\ud83d\udd10 Multiple failed login attempts (48 tries) \u2014 possible brute force attack",
+        "\ud83d\udce6 Unusually small packet size (142 bytes) \u2014 possible network flooding or scan",
+        "\ud83c\udf10 Traffic from suspicious IP range (172.16.0.254) \u2014 unknown or external source"
+      ],
+      "action_taken": "BLOCK",
+      "summary": "\ud83d\udea8 Brute Force Attack detected! Severity: CRITICAL. Immediate review recommended.",
+      "status": "active",
+      "timestamp": "2026-03-18T12:39:54.626776",
+      "resolved_at": null
+    },
+    {
+      "alert_id": "7E51C475",
+      "ip_address": "192.168.1.10",
+      "attack_type": "Normal Traffic",
+      "severity": "high",
+      "risk_score": 50,
+      "reasons": [],
+      "action_taken": "ALREADY_BLOCKED",
+      "summary": "\ud83d\udea8 Normal Traffic detected! Severity: HIGH. Immediate review recommended.",
+      "status": "active",
+      "timestamp": "2026-03-18T12:39:52.615243",
+      "resolved_at": null
+    },
+    {
+      "alert_id": "308EACDB",
+      "ip_address": "10.0.0.254",
+      "attack_type": "DDoS Attack",
+      "severity": "critical",
+      "risk_score": 52,
+      "reasons": [
+        "\u26a1 Abnormally high request count (1784 requests) \u2014 possible DDoS attack",
+        "\ud83d\udce6 Unusually small packet size (91 bytes) \u2014 possible network flooding or scan",
+        "\ud83c\udf10 Traffic from suspicious IP range (10.0.0.254) \u2014 unknown or external source"
+      ],
+      "action_taken": "BLOCK",
+      "summary": "\ud83d\udea8 DDoS Attack detected! Severity: CRITICAL. Immediate review recommended.",
+      "status": "active",
+      "timestamp": "2026-03-18T12:39:44.618356",
+      "resolved_at": null
+    },
+    {
+      "alert_id": "429B21AC",
+      "ip_address": "172.16.0.130",
+      "attack_type": "Brute Force Attack",
+      "severity": "high",
+      "risk_score": 55,
+      "reasons": [
+        "\ud83d\udd10 Multiple failed login attempts (16 tries) \u2014 possible brute force attack",
+        "\ud83c\udf10 Traffic from suspicious IP range (172.16.0.130) \u2014 unknown or external source"
+      ],
+      "action_taken": "BLOCK",
+      "summary": "\ud83d\udea8 Brute Force Attack detected! Severity: HIGH. Immediate review recommended.",
+      "status": "active",
+      "timestamp": "2026-03-18T12:39:34.618289",
+      "resolved_at": null
+    },
+    {
+      "alert_id": "61F99464",
+      "ip_address": "172.16.0.244",
+      "attack_type": "Brute Force Attack",
+      "severity": "critical",
+      "risk_score": 56,
+      "reasons": [
+        "\ud83d\udd10 Multiple failed login attempts (26 tries) \u2014 possible brute force attack",
+        "\ud83d\udce6 Unusually small packet size (144 bytes) \u2014 possible network flooding or scan",
+        "\ud83c\udf10 Traffic from suspicious IP range (172.16.0.244) \u2014 unknown or external source"
+      ],
+      "action_taken": "BLOCK",
+      "summary": "\ud83d\udea8 Brute Force Attack detected! Severity: CRITICAL. Immediate review recommended.",
+      "status": "active",
+      "timestamp": "2026-03-18T12:39:24.883195",
+      "resolved_at": null
+    },
+    {
+      "alert_id": "2096154F",
+      "ip_address": "10.0.0.1",
+      "attack_type": "DDoS Attack",
+      "severity": "critical",
+      "risk_score": 55,
+      "reasons": [
+        "\u26a1 Abnormally high request count (1871 requests) \u2014 possible DDoS attack",
+        "\ud83d\udce6 Unusually small packet size (57 bytes) \u2014 possible network flooding or scan",
+        "\ud83c\udf10 Traffic from suspicious IP range (10.0.0.1) \u2014 unknown or external source"
+      ],
+      "action_taken": "BLOCK",
+      "summary": "\ud83d\udea8 DDoS Attack detected! Severity: CRITICAL. Immediate review recommended.",
+      "status": "active",
+      "timestamp": "2026-03-18T12:39:04.615829",
+      "resolved_at": null
+    },
+    {
+      "alert_id": "094EB816",
+      "ip_address": "192.168.1.11",
+      "attack_type": "Normal Traffic",
+      "severity": "high",
+      "risk_score": 53,
+      "reasons": [],
+      "action_taken": "ALREADY_BLOCKED",
+      "summary": "\ud83d\udea8 Normal Traffic detected! Severity: HIGH. Immediate review recommended.",
+      "status": "active",
+      "timestamp": "2026-03-18T12:38:56.600816",
+      "resolved_at": null
+    },
+    {
+      "alert_id": "161D6192",
+      "ip_address": "172.16.0.98",
+      "attack_type": "Brute Force Attack",
+      "severity": "high",
+      "risk_score": 52,
+      "reasons": [
+        "\ud83d\udd10 Multiple failed login attempts (23 tries) \u2014 possible brute force attack",
+        "\ud83c\udf10 Traffic from suspicious IP range (172.16.0.98) \u2014 unknown or external source"
+      ],
+      "action_taken": "BLOCK",
+      "summary": "\ud83d\udea8 Brute Force Attack detected! Severity: HIGH. Immediate review recommended.",
+      "status": "active",
+      "timestamp": "2026-03-18T12:38:54.616878",
+      "resolved_at": null
+    },
+    {
+      "alert_id": "8512A4CF",
+      "ip_address": "172.16.0.184",
+      "attack_type": "Brute Force Attack",
+      "severity": "high",
+      "risk_score": 63,
+      "reasons": [
+        "\ud83d\udd10 Multiple failed login attempts (40 tries) \u2014 possible brute force attack",
+        "\ud83c\udf10 Traffic from suspicious IP range (172.16.0.184) \u2014 unknown or external source"
+      ],
+      "action_taken": "BLOCK",
+      "summary": "\ud83d\udea8 Brute Force Attack detected! Severity: HIGH. Immediate review recommended.",
+      "status": "active",
+      "timestamp": "2026-03-18T12:38:44.618451",
+      "resolved_at": null
+    },
+    {
+      "alert_id": "C21DE573",
+      "ip_address": "192.168.1.11",
+      "attack_type": "Normal Traffic",
+      "severity": "high",
+      "risk_score": 51,
+      "reasons": [],
+      "action_taken": "ALREADY_BLOCKED",
+      "summary": "\ud83d\udea8 Normal Traffic detected! Severity: HIGH. Immediate review recommended.",
+      "status": "active",
+      "timestamp": "2026-03-18T12:38:42.865878",
+      "resolved_at": null
+    },
+    {
+      "alert_id": "3EB37EA8",
+      "ip_address": "172.16.0.159",
+      "attack_type": "Brute Force Attack",
+      "severity": "critical",
+      "risk_score": 60,
+      "reasons": [
+        "\ud83d\udd10 Multiple failed login attempts (47 tries) \u2014 possible brute force attack",
+        "\ud83d\udce6 Unusually small packet size (102 bytes) \u2014 possible network flooding or scan",
+        "\ud83c\udf10 Traffic from suspicious IP range (172.16.0.159) \u2014 unknown or external source"
+      ],
+      "action_taken": "BLOCK",
+      "summary": "\ud83d\udea8 Brute Force Attack detected! Severity: CRITICAL. Immediate review recommended.",
+      "status": "active",
+      "timestamp": "2026-03-18T12:38:34.624379",
+      "resolved_at": null
+    },
+    {
+      "alert_id": "FD890B9C",
+      "ip_address": "172.16.0.233",
+      "attack_type": "Brute Force Attack",
+      "severity": "high",
+      "risk_score": 57,
+      "reasons": [
+        "\ud83d\udd10 Multiple failed login attempts (46 tries) \u2014 possible brute force attack",
+        "\ud83c\udf10 Traffic from suspicious IP range (172.16.0.233) \u2014 unknown or external source"
+      ],
+      "action_taken": "BLOCK",
+      "summary": "\ud83d\udea8 Brute Force Attack detected! Severity: HIGH. Immediate review recommended.",
+      "status": "active",
+      "timestamp": "2026-03-18T12:38:24.878666",
+      "resolved_at": null
+    },
+    {
+      "alert_id": "190C63F1",
+      "ip_address": "10.0.0.7",
+      "attack_type": "DDoS Attack",
+      "severity": "critical",
+      "risk_score": 51,
+      "reasons": [
+        "\u26a1 Abnormally high request count (1669 requests) \u2014 possible DDoS attack",
+        "\ud83d\udce6 Unusually small packet size (89 bytes) \u2014 possible network flooding or scan",
+        "\ud83c\udf10 Traffic from suspicious IP range (10.0.0.7) \u2014 unknown or external source"
+      ],
+      "action_taken": "BLOCK",
+      "summary": "\ud83d\udea8 DDoS Attack detected! Severity: CRITICAL. Immediate review recommended.",
+      "status": "active",
+      "timestamp": "2026-03-18T12:38:14.608516",
+      "resolved_at": null
+    },
+    {
+      "alert_id": "87D90986",
+      "ip_address": "192.168.1.11",
+      "attack_type": "Normal Traffic",
+      "severity": "high",
+      "risk_score": 52,
+      "reasons": [],
+      "action_taken": "ALREADY_BLOCKED",
+      "summary": "\ud83d\udea8 Normal Traffic detected! Severity: HIGH. Immediate review recommended.",
+      "status": "active",
+      "timestamp": "2026-03-18T12:38:00.859071",
+      "resolved_at": null
+    },
+    {
+      "alert_id": "A2F558C0",
+      "ip_address": "172.16.0.115",
+      "attack_type": "Brute Force Attack",
+      "severity": "high",
+      "risk_score": 53,
+      "reasons": [
+        "\ud83d\udd10 Multiple failed login attempts (13 tries) \u2014 possible brute force attack",
+        "\ud83c\udf10 Traffic from suspicious IP range (172.16.0.115) \u2014 unknown or external source"
+      ],
+      "action_taken": "BLOCK",
+      "summary": "\ud83d\udea8 Brute Force Attack detected! Severity: HIGH. Immediate review recommended.",
+      "status": "active",
+      "timestamp": "2026-03-18T12:37:54.623859",
+      "resolved_at": null
+    },
+    {
+      "alert_id": "29DAB834",
+      "ip_address": "10.0.0.155",
+      "attack_type": "DDoS Attack",
+      "severity": "critical",
+      "risk_score": 51,
+      "reasons": [
+        "\u26a1 Abnormally high request count (1424 requests) \u2014 possible DDoS attack",
+        "\ud83d\udce6 Unusually small packet size (49 bytes) \u2014 possible network flooding or scan",
+        "\ud83c\udf10 Traffic from suspicious IP range (10.0.0.155) \u2014 unknown or external source"
+      ],
+      "action_taken": "BLOCK",
+      "summary": "\ud83d\udea8 DDoS Attack detected! Severity: CRITICAL. Immediate review recommended.",
+      "status": "active",
+      "timestamp": "2026-03-18T12:37:53.907329",
+      "resolved_at": null
+    },
+    {
+      "alert_id": "5B4A52FA",
+      "ip_address": "10.0.0.204",
+      "attack_type": "DDoS Attack",
+      "severity": "critical",
+      "risk_score": 53,
+      "reasons": [
+        "\u26a1 Abnormally high request count (1793 requests) \u2014 possible DDoS attack",
+        "\ud83d\udce6 Unusually small packet size (47 bytes) \u2014 possible network flooding or scan",
+        "\ud83c\udf10 Traffic from suspicious IP range (10.0.0.204) \u2014 unknown or external source"
+      ],
+      "action_taken": "BLOCK",
+      "summary": "\ud83d\udea8 DDoS Attack detected! Severity: CRITICAL. Immediate review recommended.",
+      "status": "active",
+      "timestamp": "2026-03-18T12:37:44.610363",
+      "resolved_at": null
+    },
+    {
+      "alert_id": "1ECE5349",
+      "ip_address": "192.168.1.20",
+      "attack_type": "Normal Traffic",
+      "severity": "high",
+      "risk_score": 50,
+      "reasons": [],
+      "action_taken": "ALREADY_BLOCKED",
+      "summary": "\ud83d\udea8 Normal Traffic detected! Severity: HIGH. Immediate review recommended.",
+      "status": "active",
+      "timestamp": "2026-03-18T12:37:38.611076",
+      "resolved_at": null
+    },
+    {
+      "alert_id": "2EB8C74F",
+      "ip_address": "172.16.0.231",
+      "attack_type": "Brute Force Attack",
+      "severity": "critical",
+      "risk_score": 53,
+      "reasons": [
+        "\ud83d\udd10 Multiple failed login attempts (35 tries) \u2014 possible brute force attack",
+        "\ud83d\udce6 Unusually small packet size (130 bytes) \u2014 possible network flooding or scan",
+        "\ud83c\udf10 Traffic from suspicious IP range (172.16.0.231) \u2014 unknown or external source"
+      ],
+      "action_taken": "ALREADY_BLOCKED",
+      "summary": "\ud83d\udea8 Brute Force Attack detected! Severity: CRITICAL. Immediate review recommended.",
+      "status": "active",
+      "timestamp": "2026-03-18T12:37:34.616202",
+      "resolved_at": null
+    },
+    {
+      "alert_id": "1E799D40",
+      "ip_address": "172.16.0.33",
+      "attack_type": "Brute Force Attack",
+      "severity": "high",
+      "risk_score": 52,
+      "reasons": [
+        "\ud83d\udd10 Multiple failed login attempts (14 tries) \u2014 possible brute force attack",
+        "\ud83c\udf10 Traffic from suspicious IP range (172.16.0.33) \u2014 unknown or external source"
+      ],
+      "action_taken": "ALREADY_BLOCKED",
+      "summary": "\ud83d\udea8 Brute Force Attack detected! Severity: HIGH. Immediate review recommended.",
+      "status": "active",
+      "timestamp": "2026-03-18T12:37:24.869055",
+      "resolved_at": null
+    },
+    {
+      "alert_id": "670BE196",
+      "ip_address": "172.16.0.60",
+      "attack_type": "Brute Force Attack",
+      "severity": "high",
+      "risk_score": 51,
+      "reasons": [
+        "\ud83d\udd10 Multiple failed login attempts (20 tries) \u2014 possible brute force attack",
+        "\ud83c\udf10 Traffic from suspicious IP range (172.16.0.60) \u2014 unknown or external source"
+      ],
+      "action_taken": "BLOCK",
+      "summary": "\ud83d\udea8 Brute Force Attack detected! Severity: HIGH. Immediate review recommended.",
+      "status": "active",
+      "timestamp": "2026-03-18T12:37:22.973722",
+      "resolved_at": null
+    },
+    {
+      "alert_id": "F95CB4D0",
+      "ip_address": "172.16.0.13",
+      "attack_type": "Brute Force Attack",
+      "severity": "critical",
+      "risk_score": 62,
+      "reasons": [
+        "\ud83d\udd10 Multiple failed login attempts (39 tries) \u2014 possible brute force attack",
+        "\ud83d\udce6 Unusually small packet size (117 bytes) \u2014 possible network flooding or scan",
+        "\ud83c\udf10 Traffic from suspicious IP range (172.16.0.13) \u2014 unknown or external source"
+      ],
+      "action_taken": "BLOCK",
+      "summary": "\ud83d\udea8 Brute Force Attack detected! Severity: CRITICAL. Immediate review recommended.",
+      "status": "active",
+      "timestamp": "2026-03-18T12:37:14.691059",
+      "resolved_at": null
+    },
+    {
+      "alert_id": "3F5D1467",
+      "ip_address": "172.16.0.100",
+      "attack_type": "Brute Force Attack",
+      "severity": "high",
+      "risk_score": 60,
+      "reasons": [
+        "\ud83d\udd10 Multiple failed login attempts (25 tries) \u2014 possible brute force attack",
+        "\ud83c\udf10 Traffic from suspicious IP range (172.16.0.100) \u2014 unknown or external source"
+      ],
+      "action_taken": "BLOCK",
+      "summary": "\ud83d\udea8 Brute Force Attack detected! Severity: HIGH. Immediate review recommended.",
+      "status": "active",
+      "timestamp": "2026-03-18T12:37:12.925653",
+      "resolved_at": null
+    },
+    {
+      "alert_id": "31DD05EC",
+      "ip_address": "192.168.1.10",
+      "attack_type": "Normal Traffic",
+      "severity": "high",
+      "risk_score": 52,
+      "reasons": [],
+      "action_taken": "ALREADY_BLOCKED",
+      "summary": "\ud83d\udea8 Normal Traffic detected! Severity: HIGH. Immediate review recommended.",
+      "status": "active",
+      "timestamp": "2026-03-18T12:37:12.876386",
+      "resolved_at": null
+    },
+    {
+      "alert_id": "B944873B",
+      "ip_address": "192.168.1.20",
+      "attack_type": "Normal Traffic",
+      "severity": "high",
+      "risk_score": 51,
+      "reasons": [],
+      "action_taken": "ALREADY_BLOCKED",
+      "summary": "\ud83d\udea8 Normal Traffic detected! Severity: HIGH. Immediate review recommended.",
+      "status": "active",
+      "timestamp": "2026-03-18T12:37:08.870793",
+      "resolved_at": null
+    },
+    {
+      "alert_id": "B6B6C485",
+      "ip_address": "10.0.0.212",
+      "attack_type": "DDoS Attack",
+      "severity": "critical",
+      "risk_score": 53,
+      "reasons": [
+        "\u26a1 Abnormally high request count (1774 requests) \u2014 possible DDoS attack",
+        "\ud83d\udce6 Unusually small packet size (49 bytes) \u2014 possible network flooding or scan",
+        "\ud83c\udf10 Traffic from suspicious IP range (10.0.0.212) \u2014 unknown or external source"
+      ],
+      "action_taken": "BLOCK",
+      "summary": "\ud83d\udea8 DDoS Attack detected! Severity: CRITICAL. Immediate review recommended.",
+      "status": "active",
+      "timestamp": "2026-03-18T12:37:04.636116",
+      "resolved_at": null
+    },
+    {
+      "alert_id": "F618090F",
+      "ip_address": "192.168.1.11",
+      "attack_type": "Normal Traffic",
+      "severity": "high",
+      "risk_score": 51,
+      "reasons": [],
+      "action_taken": "ALREADY_BLOCKED",
+      "summary": "\ud83d\udea8 Normal Traffic detected! Severity: HIGH. Immediate review recommended.",
+      "status": "active",
+      "timestamp": "2026-03-18T12:36:54.910886",
+      "resolved_at": null
+    },
+    {
+      "alert_id": "BE8ED256",
+      "ip_address": "172.16.0.251",
+      "attack_type": "Brute Force Attack",
+      "severity": "high",
+      "risk_score": 55,
+      "reasons": [
+        "\ud83d\udd10 Multiple failed login attempts (14 tries) \u2014 possible brute force attack",
+        "\ud83c\udf10 Traffic from suspicious IP range (172.16.0.251) \u2014 unknown or external source"
+      ],
+      "action_taken": "BLOCK",
+      "summary": "\ud83d\udea8 Brute Force Attack detected! Severity: HIGH. Immediate review recommended.",
+      "status": "active",
+      "timestamp": "2026-03-18T12:36:54.858932",
+      "resolved_at": null
+    },
+    {
+      "alert_id": "DDFDFF53",
+      "ip_address": "10.0.0.12",
+      "attack_type": "DDoS Attack",
+      "severity": "critical",
+      "risk_score": 51,
+      "reasons": [
+        "\u26a1 Abnormally high request count (1642 requests) \u2014 possible DDoS attack",
+        "\ud83d\udce6 Unusually small packet size (58 bytes) \u2014 possible network flooding or scan",
+        "\ud83c\udf10 Traffic from suspicious IP range (10.0.0.12) \u2014 unknown or external source"
+      ],
+      "action_taken": "BLOCK",
+      "summary": "\ud83d\udea8 DDoS Attack detected! Severity: CRITICAL. Immediate review recommended.",
+      "status": "active",
+      "timestamp": "2026-03-18T12:36:52.958610",
+      "resolved_at": null
+    },
+    {
+      "alert_id": "CAA796D6",
+      "ip_address": "192.168.1.20",
+      "attack_type": "Normal Traffic",
+      "severity": "high",
+      "risk_score": 52,
+      "reasons": [],
+      "action_taken": "ALREADY_BLOCKED",
+      "summary": "\ud83d\udea8 Normal Traffic detected! Severity: HIGH. Immediate review recommended.",
+      "status": "active",
+      "timestamp": "2026-03-18T12:36:48.914713",
+      "resolved_at": null
+    },
+    {
+      "alert_id": "C41DFB01",
+      "ip_address": "10.0.0.237",
+      "attack_type": "DDoS Attack",
+      "severity": "critical",
+      "risk_score": 53,
+      "reasons": [
+        "\u26a1 Abnormally high request count (1664 requests) \u2014 possible DDoS attack",
+        "\ud83d\udce6 Unusually small packet size (75 bytes) \u2014 possible network flooding or scan",
+        "\ud83c\udf10 Traffic from suspicious IP range (10.0.0.237) \u2014 unknown or external source"
+      ],
+      "action_taken": "BLOCK",
+      "summary": "\ud83d\udea8 DDoS Attack detected! Severity: CRITICAL. Immediate review recommended.",
+      "status": "active",
+      "timestamp": "2026-03-18T12:36:44.617617",
+      "resolved_at": null
+    },
+    {
+      "alert_id": "7308B131",
+      "ip_address": "10.0.0.15",
+      "attack_type": "DDoS Attack",
+      "severity": "critical",
+      "risk_score": 56,
+      "reasons": [
+        "\u26a1 Abnormally high request count (1814 requests) \u2014 possible DDoS attack",
+        "\ud83d\udce6 Unusually small packet size (60 bytes) \u2014 possible network flooding or scan",
+        "\ud83c\udf10 Traffic from suspicious IP range (10.0.0.15) \u2014 unknown or external source"
+      ],
+      "action_taken": "BLOCK",
+      "summary": "\ud83d\udea8 DDoS Attack detected! Severity: CRITICAL. Immediate review recommended.",
+      "status": "active",
+      "timestamp": "2026-03-18T12:36:42.933829",
+      "resolved_at": null
+    },
+    {
+      "alert_id": "592C8327",
+      "ip_address": "10.0.0.84",
+      "attack_type": "DDoS Attack",
+      "severity": "critical",
+      "risk_score": 51,
+      "reasons": [
+        "\u26a1 Abnormally high request count (561 requests) \u2014 possible DDoS attack",
+        "\ud83d\udce6 Unusually small packet size (82 bytes) \u2014 possible network flooding or scan",
+        "\ud83c\udf10 Traffic from suspicious IP range (10.0.0.84) \u2014 unknown or external source"
+      ],
+      "action_taken": "BLOCK",
+      "summary": "\ud83d\udea8 DDoS Attack detected! Severity: CRITICAL. Immediate review recommended.",
+      "status": "active",
+      "timestamp": "2026-03-18T11:31:53.624696",
+      "resolved_at": null
+    }
+  ],
+  "stats": {
+    "total": 198,
+    "critical": 84,
+    "high": 114,
+    "medium": 0,
+    "low": 0,
+    "resolved": 0
+  },
+  "last_updated": "2026-03-21T19:41:02.692923"
+}

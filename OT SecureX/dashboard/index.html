@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>OT SecureX — SOC Dashboard</title>
+
+  <!-- Chart.js -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.0/chart.umd.min.js"></script>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="css/style.css"/>
+  <link rel="stylesheet" href="css/alerts.css"/>
+</head>
+
+<body>
+
+  <!-- ═══════════════════════════════════
+       HEADER
+  ═══════════════════════════════════ -->
+  <header class="header">
+    <div class="header-left">
+      <div class="logo">🛡️</div>
+      <div class="header-title">
+        <h1>OT SecureX</h1>
+        <span>AI-Powered Industrial IDPS</span>
+      </div>
+    </div>
+    <div class="header-right">
+      <div class="server-status" id="serverStatus">
+        <span class="status-dot"></span>
+        <span>Connecting...</span>
+      </div>
+      <div class="header-time" id="headerTime"></div>
+    </div>
+  </header>
+
+  <!-- ═══════════════════════════════════
+       STATS CARDS ROW
+  ═══════════════════════════════════ -->
+  <section class="stats-row">
+
+    <div class="stat-card critical">
+      <div class="stat-icon">🚨</div>
+      <div class="stat-info">
+        <div class="stat-number" id="totalAlerts">0</div>
+        <div class="stat-label">Total Alerts</div>
+      </div>
+    </div>
+
+    <div class="stat-card danger">
+      <div class="stat-icon">🛑</div>
+      <div class="stat-info">
+        <div class="stat-number" id="blockedIPs">0</div>
+        <div class="stat-label">Blocked IPs</div>
+      </div>
+    </div>
+
+    <div class="stat-card warning">
+      <div class="stat-icon">📡</div>
+      <div class="stat-info">
+        <div class="stat-number" id="onlineDevices">0</div>
+        <div class="stat-label">Online Devices</div>
+      </div>
+    </div>
+
+    <div class="stat-card safe">
+      <div class="stat-icon">🔮</div>
+      <div class="stat-info">
+        <div class="stat-number" id="riskLevel">LOW</div>
+        <div class="stat-label">Current Risk</div>
+      </div>
+    </div>
+
+  </section>
+
+  <!-- ═══════════════════════════════════
+       MAIN CONTENT GRID
+  ═══════════════════════════════════ -->
+  <main class="main-grid">
+
+    <!-- LEFT COLUMN -->
+    <div class="left-col">
+
+      <!-- Traffic Chart -->
+      <div class="card">
+        <div class="card-header">
+          <h2>📈 Live Traffic Monitor</h2>
+          <span class="badge green">Live</span>
+        </div>
+        <canvas id="trafficChart"></canvas>
+      </div>
+
+      <!-- Threat Chart -->
+      <div class="card">
+        <div class="card-header">
+          <h2>🎯 Threat Distribution</h2>
+        </div>
+        <canvas id="threatChart"></canvas>
+      </div>
+
+    </div>
+
+    <!-- MIDDLE COLUMN -->
+    <div class="middle-col">
+
+      <!-- Live Alerts Feed -->
+      <div class="card alerts-card">
+        <div class="card-header">
+          <h2>🚨 Live Alerts</h2>
+          <span class="badge red" id="activeAlertCount">0</span>
+        </div>
+        <div class="alerts-feed" id="alertsFeed">
+          <div class="no-alerts">
+            ✅ No alerts yet — system monitoring...
+          </div>
+        </div>
+      </div>
+
+      <!-- Prediction Panel -->
+      <div class="card">
+        <div class="card-header">
+          <h2>🔮 Attack Prediction</h2>
+        </div>
+        <div class="prediction-panel" id="predictionPanel">
+          <div class="prediction-status low" id="predictionStatus">
+            <div class="pred-icon">✅</div>
+            <div class="pred-text">
+              <strong>No Attack Predicted</strong>
+              <span>System is stable</span>
+            </div>
+            <div class="pred-score" id="predScore">0%</div>
+          </div>
+          <div class="pred-reasons" id="predReasons">
+            <p>✅ Monitoring traffic patterns...</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- RIGHT COLUMN -->
+    <div class="right-col">
+
+      <!-- Device Status -->
+      <div class="card">
+        <div class="card-header">
+          <h2>📡 Device Status</h2>
+        </div>
+        <div class="devices-list" id="devicesList">
+          <p>Loading devices...</p>
+        </div>
+      </div>
+
+      <!-- Blocked IPs -->
+      <div class="card">
+        <div class="card-header">
+          <h2>🛑 Blocked IPs</h2>
+          <span class="badge red" id="blockedCount">0</span>
+        </div>
+        <div class="blocked-list" id="blockedList">
+          <p class="no-data">No IPs blocked yet</p>
+        </div>
+      </div>
+
+      <!-- Prevention Mode Toggle -->
+      <div class="card">
+        <div class="card-header">
+          <h2>⚙️ Prevention Mode</h2>
+        </div>
+        <div class="toggle-panel">
+          <div class="toggle-info">
+            <span id="modeLabel">AUTO MODE</span>
+            <small id="modeDesc">
+              System blocks threats automatically
+            </small>
+          </div>
+          <label class="toggle-switch">
+            <input type="checkbox" id="modeToggle"
+                   checked onchange="toggleMode()"/>
+            <span class="slider"></span>
+          </label>
+        </div>
+      </div>
+
+    </div>
+
+  </main>
+
+  <!-- ═══════════════════════════════════
+       MALWARE SCANNER SECTION
+  ═══════════════════════════════════ -->
+  <section class="scanner-section">
+    <div class="card">
+      <div class="card-header">
+        <h2>🦠 Malware File Scanner</h2>
+      </div>
+      <div class="scanner-grid">
+
+        <div class="scanner-inputs">
+          <div class="input-row">
+            <label>File Name</label>
+            <input type="text" id="fileName"
+                   placeholder="suspicious.exe"/>
+          </div>
+          <div class="input-row">
+            <label>File Size (KB)</label>
+            <input type="number" id="fileSize"
+                   placeholder="450"/>
+          </div>
+          <div class="input-row">
+            <label>Entropy (0-8)</label>
+            <input type="number" id="fileEntropy"
+                   step="0.1" placeholder="7.4"/>
+          </div>
+          <div class="input-row">
+            <label>Is Packed?</label>
+            <select id="isPacked">
+              <option value="0">No</option>
+              <option value="1">Yes</option>
+            </select>
+          </div>
+          <div class="input-row">
+            <label>Has Base64?</label>
+            <select id="hasBase64">
+              <option value="0">No</option>
+              <option value="1">Yes</option>
+            </select>
+          </div>
+          <div class="input-row">
+            <label>Suspicious Strings?</label>
+            <select id="hasSuspicious">
+              <option value="0">No</option>
+              <option value="1">Yes</option>
+            </select>
+          </div>
+          <button class="scan-btn"
+                  onclick="scanFile()">
+            🔍 Scan File
+          </button>
+        </div>
+
+        <div class="scanner-result" id="scannerResult">
+          <div class="scan-placeholder">
+            👆 Enter file details and click Scan
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════
+       FOOTER
+  ═══════════════════════════════════ -->
+  <footer class="footer">
+    <span>🛡️ OT SecureX v1.0.0</span>
+    <span>AI-Powered IDPS for Industrial IT-OT Networks</span>
+    <span id="footerTime"></span>
+  </footer>
+
+  <!-- JS Files -->
+  <script src="js/api.js"></script>
+  <script src="js/charts.js"></script>
+  <script src="js/alerts.js"></script>
+  <script src="js/devices.js"></script>
+  <script src="js/main.js"></script>
+
+</body>
+</html>

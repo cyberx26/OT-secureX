@@ -1,0 +1,84 @@
+{
+  "devices": [
+    {
+      "device_id": "DEV_001",
+      "name": "Temperature Sensor - Zone A",
+      "type": "temp_sensor",
+      "ip_address": "192.168.1.10",
+      "location": "Factory Floor - Zone A",
+      "protocol": "MQTT",
+      "status": "online",
+      "risk_level": "low"
+    },
+    {
+      "device_id": "DEV_002",
+      "name": "Temperature Sensor - Zone B",
+      "type": "temp_sensor",
+      "ip_address": "192.168.1.11",
+      "location": "Factory Floor - Zone B",
+      "protocol": "MQTT",
+      "status": "online",
+      "risk_level": "low"
+    },
+    {
+      "device_id": "DEV_003",
+      "name": "PLC Controller - Line 1",
+      "type": "plc_controller",
+      "ip_address": "192.168.1.20",
+      "location": "Control Room - Line 1",
+      "protocol": "Modbus",
+      "status": "online",
+      "risk_level": "high"
+    },
+    {
+      "device_id": "DEV_004",
+      "name": "PLC Controller - Line 2",
+      "type": "plc_controller",
+      "ip_address": "192.168.1.21",
+      "location": "Control Room - Line 2",
+      "protocol": "Modbus",
+      "status": "online",
+      "risk_level": "high"
+    },
+    {
+      "device_id": "DEV_005",
+      "name": "Pressure Sensor - Tank 1",
+      "type": "pressure_sensor",
+      "ip_address": "192.168.1.30",
+      "location": "Storage - Tank 1",
+      "protocol": "OPC-UA",
+      "status": "online",
+      "risk_level": "medium"
+    },
+    {
+      "device_id": "DEV_006",
+      "name": "Flow Meter - Pipeline A",
+      "type": "flow_meter",
+      "ip_address": "192.168.1.40",
+      "location": "Pipeline A",
+      "protocol": "OPC-UA",
+      "status": "offline",
+      "risk_level": "medium"
+    },
+    {
+      "device_id": "DEV_007",
+      "name": "SCADA Gateway",
+      "type": "scada",
+      "ip_address": "192.168.1.50",
+      "location": "Server Room",
+      "protocol": "DNP3",
+      "status": "online",
+      "risk_level": "critical"
+    },
+    {
+      "device_id": "DEV_008",
+      "name": "HMI Panel - Main",
+      "type": "hmi",
+      "ip_address": "192.168.1.60",
+      "location": "Control Room - Main",
+      "protocol": "Ethernet/IP",
+      "status": "online",
+      "risk_level": "high"
+    }
+  ]
+}
