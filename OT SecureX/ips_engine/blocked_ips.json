@@ -1,0 +1,915 @@
+{
+  "blocked_ips": {
+    "10.0.0.122": {
+      "ip_address": "10.0.0.122",
+      "reason": "DDoS Attack",
+      "risk_score": 51,
+      "blocked_at": "2026-03-18T11:25:23.297085",
+      "status": "blocked"
+    },
+    "10.0.0.176": {
+      "ip_address": "10.0.0.176",
+      "reason": "DDoS Attack",
+      "risk_score": 52,
+      "blocked_at": "2026-03-18T11:25:33.617015",
+      "status": "blocked"
+    },
+    "10.0.0.174": {
+      "ip_address": "10.0.0.174",
+      "reason": "DDoS Attack",
+      "risk_score": 52,
+      "blocked_at": "2026-03-18T11:25:43.299312",
+      "status": "blocked"
+    },
+    "172.16.0.208": {
+      "ip_address": "172.16.0.208",
+      "reason": "Brute Force Attack",
+      "risk_score": 58,
+      "blocked_at": "2026-03-18T11:25:43.928004",
+      "status": "blocked"
+    },
+    "192.168.1.10": {
+      "ip_address": "192.168.1.10",
+      "reason": "Normal Traffic",
+      "risk_score": 50,
+      "blocked_at": "2026-03-18T11:25:47.284495",
+      "status": "blocked"
+    },
+    "10.0.0.30": {
+      "ip_address": "10.0.0.30",
+      "reason": "DDoS Attack",
+      "risk_score": 53,
+      "blocked_at": "2026-03-18T11:25:53.279551",
+      "status": "blocked"
+    },
+    "172.16.0.136": {
+      "ip_address": "172.16.0.136",
+      "reason": "Brute Force Attack",
+      "risk_score": 50,
+      "blocked_at": "2026-03-18T11:25:53.606080",
+      "status": "blocked"
+    },
+    "10.0.0.160": {
+      "ip_address": "10.0.0.160",
+      "reason": "DDoS Attack",
+      "risk_score": 53,
+      "blocked_at": "2026-03-18T11:26:03.592468",
+      "status": "blocked"
+    },
+    "172.16.0.227": {
+      "ip_address": "172.16.0.227",
+      "reason": "Brute Force Attack",
+      "risk_score": 64,
+      "blocked_at": "2026-03-18T11:26:03.608997",
+      "status": "blocked"
+    },
+    "192.168.1.11": {
+      "ip_address": "192.168.1.11",
+      "reason": "Normal Traffic",
+      "risk_score": 50,
+      "blocked_at": "2026-03-18T11:26:07.894859",
+      "status": "blocked"
+    },
+    "10.0.0.93": {
+      "ip_address": "10.0.0.93",
+      "reason": "DDoS Attack",
+      "risk_score": 55,
+      "blocked_at": "2026-03-18T11:26:13.302770",
+      "status": "blocked"
+    },
+    "172.16.0.140": {
+      "ip_address": "172.16.0.140",
+      "reason": "Brute Force Attack",
+      "risk_score": 54,
+      "blocked_at": "2026-03-18T11:26:13.904184",
+      "status": "blocked"
+    },
+    "10.0.0.32": {
+      "ip_address": "10.0.0.32",
+      "reason": "DDoS Attack",
+      "risk_score": 53,
+      "blocked_at": "2026-03-18T11:26:23.290547",
+      "status": "blocked"
+    },
+    "10.0.0.86": {
+      "ip_address": "10.0.0.86",
+      "reason": "DDoS Attack",
+      "risk_score": 57,
+      "blocked_at": "2026-03-18T11:26:23.606236",
+      "status": "blocked"
+    },
+    "172.16.0.70": {
+      "ip_address": "172.16.0.70",
+      "reason": "Brute Force Attack",
+      "risk_score": 57,
+      "blocked_at": "2026-03-18T11:26:33.606629",
+      "status": "blocked"
+    },
+    "172.16.0.77": {
+      "ip_address": "172.16.0.77",
+      "reason": "Brute Force Attack",
+      "risk_score": 63,
+      "blocked_at": "2026-03-18T11:26:33.624831",
+      "status": "blocked"
+    },
+    "10.0.0.148": {
+      "ip_address": "10.0.0.148",
+      "reason": "DDoS Attack",
+      "risk_score": 54,
+      "blocked_at": "2026-03-18T11:26:43.296236",
+      "status": "blocked"
+    },
+    "172.16.0.30": {
+      "ip_address": "172.16.0.30",
+      "reason": "Brute Force Attack",
+      "risk_score": 57,
+      "blocked_at": "2026-03-18T11:26:53.610449",
+      "status": "blocked"
+    },
+    "172.16.0.162": {
+      "ip_address": "172.16.0.162",
+      "reason": "Brute Force Attack",
+      "risk_score": 60,
+      "blocked_at": "2026-03-18T11:27:03.603895",
+      "status": "blocked"
+    },
+    "10.0.0.253": {
+      "ip_address": "10.0.0.253",
+      "reason": "DDoS Attack",
+      "risk_score": 55,
+      "blocked_at": "2026-03-18T11:27:13.305348",
+      "status": "blocked"
+    },
+    "172.16.0.231": {
+      "ip_address": "172.16.0.231",
+      "reason": "Brute Force Attack",
+      "risk_score": 63,
+      "blocked_at": "2026-03-18T11:27:13.925434",
+      "status": "blocked"
+    },
+    "10.0.0.186": {
+      "ip_address": "10.0.0.186",
+      "reason": "DDoS Attack",
+      "risk_score": 50,
+      "blocked_at": "2026-03-18T11:27:23.599880",
+      "status": "blocked"
+    },
+    "172.16.0.38": {
+      "ip_address": "172.16.0.38",
+      "reason": "Brute Force Attack",
+      "risk_score": 53,
+      "blocked_at": "2026-03-18T11:27:33.602633",
+      "status": "blocked"
+    },
+    "10.0.0.21": {
+      "ip_address": "10.0.0.21",
+      "reason": "DDoS Attack",
+      "risk_score": 51,
+      "blocked_at": "2026-03-18T11:27:33.622602",
+      "status": "blocked"
+    },
+    "192.168.1.20": {
+      "ip_address": "192.168.1.20",
+      "reason": "Normal Traffic",
+      "risk_score": 51,
+      "blocked_at": "2026-03-18T11:27:35.308213",
+      "status": "blocked"
+    },
+    "10.0.0.215": {
+      "ip_address": "10.0.0.215",
+      "reason": "DDoS Attack",
+      "risk_score": 53,
+      "blocked_at": "2026-03-18T11:27:43.292304",
+      "status": "blocked"
+    },
+    "172.16.0.68": {
+      "ip_address": "172.16.0.68",
+      "reason": "Brute Force Attack",
+      "risk_score": 62,
+      "blocked_at": "2026-03-18T11:27:43.918346",
+      "status": "blocked"
+    },
+    "172.16.0.188": {
+      "ip_address": "172.16.0.188",
+      "reason": "Brute Force Attack",
+      "risk_score": 58,
+      "blocked_at": "2026-03-18T11:27:53.591038",
+      "status": "blocked"
+    },
+    "172.16.0.223": {
+      "ip_address": "172.16.0.223",
+      "reason": "Brute Force Attack",
+      "risk_score": 51,
+      "blocked_at": "2026-03-18T11:27:54.641107",
+      "status": "blocked"
+    },
+    "10.0.0.139": {
+      "ip_address": "10.0.0.139",
+      "reason": "DDoS Attack",
+      "risk_score": 50,
+      "blocked_at": "2026-03-18T11:28:03.286144",
+      "status": "blocked"
+    },
+    "10.0.0.158": {
+      "ip_address": "10.0.0.158",
+      "reason": "DDoS Attack",
+      "risk_score": 50,
+      "blocked_at": "2026-03-18T11:28:03.602133",
+      "status": "blocked"
+    },
+    "172.16.0.110": {
+      "ip_address": "172.16.0.110",
+      "reason": "Brute Force Attack",
+      "risk_score": 66,
+      "blocked_at": "2026-03-18T11:28:23.306041",
+      "status": "blocked"
+    },
+    "10.0.0.16": {
+      "ip_address": "10.0.0.16",
+      "reason": "DDoS Attack",
+      "risk_score": 57,
+      "blocked_at": "2026-03-18T11:28:23.604192",
+      "status": "blocked"
+    },
+    "172.16.0.9": {
+      "ip_address": "172.16.0.9",
+      "reason": "Brute Force Attack",
+      "risk_score": 58,
+      "blocked_at": "2026-03-18T11:28:33.611675",
+      "status": "blocked"
+    },
+    "10.0.0.233": {
+      "ip_address": "10.0.0.233",
+      "reason": "DDoS Attack",
+      "risk_score": 53,
+      "blocked_at": "2026-03-18T11:28:33.628003",
+      "status": "blocked"
+    },
+    "10.0.0.198": {
+      "ip_address": "10.0.0.198",
+      "reason": "DDoS Attack",
+      "risk_score": 51,
+      "blocked_at": "2026-03-18T11:28:43.297809",
+      "status": "blocked"
+    },
+    "10.0.0.54": {
+      "ip_address": "10.0.0.54",
+      "reason": "DDoS Attack",
+      "risk_score": 53,
+      "blocked_at": "2026-03-18T11:28:53.289419",
+      "status": "blocked"
+    },
+    "10.0.0.25": {
+      "ip_address": "10.0.0.25",
+      "reason": "DDoS Attack",
+      "risk_score": 52,
+      "blocked_at": "2026-03-18T11:28:53.586911",
+      "status": "blocked"
+    },
+    "10.0.0.208": {
+      "ip_address": "10.0.0.208",
+      "reason": "DDoS Attack",
+      "risk_score": 58,
+      "blocked_at": "2026-03-18T11:29:03.605953",
+      "status": "blocked"
+    },
+    "172.16.0.19": {
+      "ip_address": "172.16.0.19",
+      "reason": "Brute Force Attack",
+      "risk_score": 58,
+      "blocked_at": "2026-03-18T11:29:03.635966",
+      "status": "blocked"
+    },
+    "172.16.0.62": {
+      "ip_address": "172.16.0.62",
+      "reason": "Brute Force Attack",
+      "risk_score": 54,
+      "blocked_at": "2026-03-18T11:29:13.304608",
+      "status": "blocked"
+    },
+    "10.0.0.45": {
+      "ip_address": "10.0.0.45",
+      "reason": "DDoS Attack",
+      "risk_score": 52,
+      "blocked_at": "2026-03-18T11:29:13.919680",
+      "status": "blocked"
+    },
+    "172.16.0.174": {
+      "ip_address": "172.16.0.174",
+      "reason": "Brute Force Attack",
+      "risk_score": 54,
+      "blocked_at": "2026-03-18T11:29:23.291392",
+      "status": "blocked"
+    },
+    "172.16.0.198": {
+      "ip_address": "172.16.0.198",
+      "reason": "Brute Force Attack",
+      "risk_score": 62,
+      "blocked_at": "2026-03-18T11:29:23.599847",
+      "status": "blocked"
+    },
+    "172.16.0.239": {
+      "ip_address": "172.16.0.239",
+      "reason": "Brute Force Attack",
+      "risk_score": 61,
+      "blocked_at": "2026-03-18T11:29:33.604657",
+      "status": "blocked"
+    },
+    "172.16.0.66": {
+      "ip_address": "172.16.0.66",
+      "reason": "Brute Force Attack",
+      "risk_score": 56,
+      "blocked_at": "2026-03-18T11:29:33.627443",
+      "status": "blocked"
+    },
+    "10.0.0.241": {
+      "ip_address": "10.0.0.241",
+      "reason": "DDoS Attack",
+      "risk_score": 54,
+      "blocked_at": "2026-03-18T11:29:43.299914",
+      "status": "blocked"
+    },
+    "10.0.0.94": {
+      "ip_address": "10.0.0.94",
+      "reason": "DDoS Attack",
+      "risk_score": 51,
+      "blocked_at": "2026-03-18T11:29:43.928236",
+      "status": "blocked"
+    },
+    "172.16.0.92": {
+      "ip_address": "172.16.0.92",
+      "reason": "Brute Force Attack",
+      "risk_score": 59,
+      "blocked_at": "2026-03-18T11:29:53.605851",
+      "status": "blocked"
+    },
+    "172.16.0.28": {
+      "ip_address": "172.16.0.28",
+      "reason": "Brute Force Attack",
+      "risk_score": 61,
+      "blocked_at": "2026-03-18T11:29:53.629912",
+      "status": "blocked"
+    },
+    "10.0.0.29": {
+      "ip_address": "10.0.0.29",
+      "reason": "DDoS Attack",
+      "risk_score": 50,
+      "blocked_at": "2026-03-18T11:30:03.588477",
+      "status": "blocked"
+    },
+    "10.0.0.202": {
+      "ip_address": "10.0.0.202",
+      "reason": "DDoS Attack",
+      "risk_score": 51,
+      "blocked_at": "2026-03-18T11:30:03.613032",
+      "status": "blocked"
+    },
+    "172.16.0.2": {
+      "ip_address": "172.16.0.2",
+      "reason": "Brute Force Attack",
+      "risk_score": 58,
+      "blocked_at": "2026-03-18T11:30:23.305306",
+      "status": "blocked"
+    },
+    "172.16.0.85": {
+      "ip_address": "172.16.0.85",
+      "reason": "Brute Force Attack",
+      "risk_score": 54,
+      "blocked_at": "2026-03-18T11:30:23.605503",
+      "status": "blocked"
+    },
+    "10.0.0.200": {
+      "ip_address": "10.0.0.200",
+      "reason": "DDoS Attack",
+      "risk_score": 57,
+      "blocked_at": "2026-03-18T11:30:33.605505",
+      "status": "blocked"
+    },
+    "172.16.0.125": {
+      "ip_address": "172.16.0.125",
+      "reason": "Brute Force Attack",
+      "risk_score": 60,
+      "blocked_at": "2026-03-18T11:30:33.616986",
+      "status": "blocked"
+    },
+    "172.16.0.64": {
+      "ip_address": "172.16.0.64",
+      "reason": "Brute Force Attack",
+      "risk_score": 54,
+      "blocked_at": "2026-03-18T11:30:43.605050",
+      "status": "blocked"
+    },
+    "10.0.0.120": {
+      "ip_address": "10.0.0.120",
+      "reason": "DDoS Attack",
+      "risk_score": 57,
+      "blocked_at": "2026-03-18T11:30:53.286748",
+      "status": "blocked"
+    },
+    "172.16.0.33": {
+      "ip_address": "172.16.0.33",
+      "reason": "Brute Force Attack",
+      "risk_score": 60,
+      "blocked_at": "2026-03-18T11:30:53.585314",
+      "status": "blocked"
+    },
+    "10.0.0.184": {
+      "ip_address": "10.0.0.184",
+      "reason": "DDoS Attack",
+      "risk_score": 56,
+      "blocked_at": "2026-03-18T11:31:03.545946",
+      "status": "blocked"
+    },
+    "172.16.0.179": {
+      "ip_address": "172.16.0.179",
+      "reason": "Brute Force Attack",
+      "risk_score": 53,
+      "blocked_at": "2026-03-18T11:31:03.596252",
+      "status": "blocked"
+    },
+    "172.16.0.158": {
+      "ip_address": "172.16.0.158",
+      "reason": "Brute Force Attack",
+      "risk_score": 64,
+      "blocked_at": "2026-03-18T11:31:13.292714",
+      "status": "blocked"
+    },
+    "10.0.0.238": {
+      "ip_address": "10.0.0.238",
+      "reason": "DDoS Attack",
+      "risk_score": 54,
+      "blocked_at": "2026-03-18T11:31:13.908674",
+      "status": "blocked"
+    },
+    "172.16.0.119": {
+      "ip_address": "172.16.0.119",
+      "reason": "Brute Force Attack",
+      "risk_score": 54,
+      "blocked_at": "2026-03-18T11:31:23.297800",
+      "status": "blocked"
+    },
+    "172.16.0.203": {
+      "ip_address": "172.16.0.203",
+      "reason": "Brute Force Attack",
+      "risk_score": 55,
+      "blocked_at": "2026-03-18T11:31:44.742221",
+      "status": "blocked"
+    },
+    "172.16.0.224": {
+      "ip_address": "172.16.0.224",
+      "reason": "Brute Force Attack",
+      "risk_score": 61,
+      "blocked_at": "2026-03-18T11:31:53.288842",
+      "status": "blocked"
+    },
+    "10.0.0.84": {
+      "ip_address": "10.0.0.84",
+      "reason": "DDoS Attack",
+      "risk_score": 51,
+      "blocked_at": "2026-03-18T11:31:53.613016",
+      "status": "blocked"
+    },
+    "10.0.0.15": {
+      "ip_address": "10.0.0.15",
+      "reason": "DDoS Attack",
+      "risk_score": 56,
+      "blocked_at": "2026-03-18T12:36:42.931819",
+      "status": "blocked"
+    },
+    "10.0.0.237": {
+      "ip_address": "10.0.0.237",
+      "reason": "DDoS Attack",
+      "risk_score": 53,
+      "blocked_at": "2026-03-18T12:36:44.611063",
+      "status": "blocked"
+    },
+    "10.0.0.12": {
+      "ip_address": "10.0.0.12",
+      "reason": "DDoS Attack",
+      "risk_score": 51,
+      "blocked_at": "2026-03-18T12:36:52.955294",
+      "status": "blocked"
+    },
+    "172.16.0.251": {
+      "ip_address": "172.16.0.251",
+      "reason": "Brute Force Attack",
+      "risk_score": 55,
+      "blocked_at": "2026-03-18T12:36:54.850507",
+      "status": "blocked"
+    },
+    "10.0.0.212": {
+      "ip_address": "10.0.0.212",
+      "reason": "DDoS Attack",
+      "risk_score": 53,
+      "blocked_at": "2026-03-18T12:37:04.632311",
+      "status": "blocked"
+    },
+    "172.16.0.100": {
+      "ip_address": "172.16.0.100",
+      "reason": "Brute Force Attack",
+      "risk_score": 60,
+      "blocked_at": "2026-03-18T12:37:12.919788",
+      "status": "blocked"
+    },
+    "172.16.0.13": {
+      "ip_address": "172.16.0.13",
+      "reason": "Brute Force Attack",
+      "risk_score": 62,
+      "blocked_at": "2026-03-18T12:37:14.689049",
+      "status": "blocked"
+    },
+    "172.16.0.60": {
+      "ip_address": "172.16.0.60",
+      "reason": "Brute Force Attack",
+      "risk_score": 51,
+      "blocked_at": "2026-03-18T12:37:22.968617",
+      "status": "blocked"
+    },
+    "10.0.0.204": {
+      "ip_address": "10.0.0.204",
+      "reason": "DDoS Attack",
+      "risk_score": 53,
+      "blocked_at": "2026-03-18T12:37:44.600330",
+      "status": "blocked"
+    },
+    "10.0.0.155": {
+      "ip_address": "10.0.0.155",
+      "reason": "DDoS Attack",
+      "risk_score": 51,
+      "blocked_at": "2026-03-18T12:37:53.907329",
+      "status": "blocked"
+    },
+    "172.16.0.115": {
+      "ip_address": "172.16.0.115",
+      "reason": "Brute Force Attack",
+      "risk_score": 53,
+      "blocked_at": "2026-03-18T12:37:54.612100",
+      "status": "blocked"
+    },
+    "10.0.0.7": {
+      "ip_address": "10.0.0.7",
+      "reason": "DDoS Attack",
+      "risk_score": 51,
+      "blocked_at": "2026-03-18T12:38:14.605489",
+      "status": "blocked"
+    },
+    "172.16.0.233": {
+      "ip_address": "172.16.0.233",
+      "reason": "Brute Force Attack",
+      "risk_score": 57,
+      "blocked_at": "2026-03-18T12:38:24.874646",
+      "status": "blocked"
+    },
+    "172.16.0.159": {
+      "ip_address": "172.16.0.159",
+      "reason": "Brute Force Attack",
+      "risk_score": 60,
+      "blocked_at": "2026-03-18T12:38:34.612335",
+      "status": "blocked"
+    },
+    "172.16.0.184": {
+      "ip_address": "172.16.0.184",
+      "reason": "Brute Force Attack",
+      "risk_score": 63,
+      "blocked_at": "2026-03-18T12:38:44.607446",
+      "status": "blocked"
+    },
+    "172.16.0.98": {
+      "ip_address": "172.16.0.98",
+      "reason": "Brute Force Attack",
+      "risk_score": 52,
+      "blocked_at": "2026-03-18T12:38:54.609852",
+      "status": "blocked"
+    },
+    "10.0.0.1": {
+      "ip_address": "10.0.0.1",
+      "reason": "DDoS Attack",
+      "risk_score": 55,
+      "blocked_at": "2026-03-18T12:39:04.612236",
+      "status": "blocked"
+    },
+    "172.16.0.244": {
+      "ip_address": "172.16.0.244",
+      "reason": "Brute Force Attack",
+      "risk_score": 56,
+      "blocked_at": "2026-03-18T12:39:24.877556",
+      "status": "blocked"
+    },
+    "172.16.0.130": {
+      "ip_address": "172.16.0.130",
+      "reason": "Brute Force Attack",
+      "risk_score": 55,
+      "blocked_at": "2026-03-18T12:39:34.611344",
+      "status": "blocked"
+    },
+    "10.0.0.254": {
+      "ip_address": "10.0.0.254",
+      "reason": "DDoS Attack",
+      "risk_score": 52,
+      "blocked_at": "2026-03-18T12:39:44.610211",
+      "status": "blocked"
+    },
+    "172.16.0.254": {
+      "ip_address": "172.16.0.254",
+      "reason": "Brute Force Attack",
+      "risk_score": 60,
+      "blocked_at": "2026-03-18T12:39:54.619093",
+      "status": "blocked"
+    },
+    "10.0.0.128": {
+      "ip_address": "10.0.0.128",
+      "reason": "DDoS Attack",
+      "risk_score": 54,
+      "blocked_at": "2026-03-18T12:40:04.608469",
+      "status": "blocked"
+    },
+    "10.0.0.20": {
+      "ip_address": "10.0.0.20",
+      "reason": "DDoS Attack",
+      "risk_score": 53,
+      "blocked_at": "2026-03-18T12:40:24.878397",
+      "status": "blocked"
+    },
+    "172.16.0.86": {
+      "ip_address": "172.16.0.86",
+      "reason": "Brute Force Attack",
+      "risk_score": 50,
+      "blocked_at": "2026-03-18T12:40:34.613043",
+      "status": "blocked"
+    },
+    "10.0.0.39": {
+      "ip_address": "10.0.0.39",
+      "reason": "DDoS Attack",
+      "risk_score": 57,
+      "blocked_at": "2026-03-18T12:40:54.609409",
+      "status": "blocked"
+    },
+    "10.0.0.19": {
+      "ip_address": "10.0.0.19",
+      "reason": "DDoS Attack",
+      "risk_score": 50,
+      "blocked_at": "2026-03-18T12:41:24.874183",
+      "status": "blocked"
+    },
+    "10.0.0.193": {
+      "ip_address": "10.0.0.193",
+      "reason": "DDoS Attack",
+      "risk_score": 52,
+      "blocked_at": "2026-03-18T12:41:34.611971",
+      "status": "blocked"
+    },
+    "172.16.0.187": {
+      "ip_address": "172.16.0.187",
+      "reason": "Brute Force Attack",
+      "risk_score": 53,
+      "blocked_at": "2026-03-18T12:41:44.606707",
+      "status": "blocked"
+    },
+    "10.0.0.3": {
+      "ip_address": "10.0.0.3",
+      "reason": "DDoS Attack",
+      "risk_score": 56,
+      "blocked_at": "2026-03-18T12:41:54.617411",
+      "status": "blocked"
+    },
+    "172.16.0.81": {
+      "ip_address": "172.16.0.81",
+      "reason": "Brute Force Attack",
+      "risk_score": 53,
+      "blocked_at": "2026-03-18T12:42:34.616397",
+      "status": "blocked"
+    },
+    "10.0.0.33": {
+      "ip_address": "10.0.0.33",
+      "reason": "DDoS Attack",
+      "risk_score": 52,
+      "blocked_at": "2026-03-18T12:42:44.609601",
+      "status": "blocked"
+    },
+    "172.16.0.95": {
+      "ip_address": "172.16.0.95",
+      "reason": "Brute Force Attack",
+      "risk_score": 56,
+      "blocked_at": "2026-03-18T12:42:54.621977",
+      "status": "blocked"
+    },
+    "172.16.0.193": {
+      "ip_address": "172.16.0.193",
+      "reason": "Brute Force Attack",
+      "risk_score": 60,
+      "blocked_at": "2026-03-18T12:43:04.615362",
+      "status": "blocked"
+    },
+    "172.16.0.73": {
+      "ip_address": "172.16.0.73",
+      "reason": "Brute Force Attack",
+      "risk_score": 60,
+      "blocked_at": "2026-03-18T12:43:14.603979",
+      "status": "blocked"
+    },
+    "172.16.0.116": {
+      "ip_address": "172.16.0.116",
+      "reason": "Brute Force Attack",
+      "risk_score": 61,
+      "blocked_at": "2026-03-18T12:43:44.608010",
+      "status": "blocked"
+    },
+    "172.16.0.241": {
+      "ip_address": "172.16.0.241",
+      "reason": "Brute Force Attack",
+      "risk_score": 52,
+      "blocked_at": "2026-03-18T12:44:34.921501",
+      "status": "blocked"
+    },
+    "10.0.0.6": {
+      "ip_address": "10.0.0.6",
+      "reason": "DDoS Attack",
+      "risk_score": 59,
+      "blocked_at": "2026-03-18T12:44:44.650628",
+      "status": "blocked"
+    },
+    "172.16.0.186": {
+      "ip_address": "172.16.0.186",
+      "reason": "Brute Force Attack",
+      "risk_score": 53,
+      "blocked_at": "2026-03-18T12:45:14.638765",
+      "status": "blocked"
+    },
+    "10.0.0.87": {
+      "ip_address": "10.0.0.87",
+      "reason": "DDoS Attack",
+      "risk_score": 50,
+      "blocked_at": "2026-03-18T12:45:24.650248",
+      "status": "blocked"
+    },
+    "10.0.0.111": {
+      "ip_address": "10.0.0.111",
+      "reason": "DDoS Attack",
+      "risk_score": 54,
+      "blocked_at": "2026-03-18T12:56:14.004881",
+      "status": "blocked"
+    },
+    "10.0.0.182": {
+      "ip_address": "10.0.0.182",
+      "reason": "DDoS Attack",
+      "risk_score": 53,
+      "blocked_at": "2026-03-18T12:56:14.659869",
+      "status": "blocked"
+    },
+    "172.16.0.226": {
+      "ip_address": "172.16.0.226",
+      "reason": "Brute Force Attack",
+      "risk_score": 56,
+      "blocked_at": "2026-03-18T12:56:24.018568",
+      "status": "blocked"
+    },
+    "172.16.0.89": {
+      "ip_address": "172.16.0.89",
+      "reason": "Brute Force Attack",
+      "risk_score": 59,
+      "blocked_at": "2026-03-18T12:56:24.652484",
+      "status": "blocked"
+    },
+    "172.16.0.209": {
+      "ip_address": "172.16.0.209",
+      "reason": "Brute Force Attack",
+      "risk_score": 55,
+      "blocked_at": "2026-03-18T12:56:34.896178",
+      "status": "blocked"
+    },
+    "172.16.0.114": {
+      "ip_address": "172.16.0.114",
+      "reason": "Brute Force Attack",
+      "risk_score": 54,
+      "blocked_at": "2026-03-18T12:56:54.654311",
+      "status": "blocked"
+    },
+    "10.0.0.96": {
+      "ip_address": "10.0.0.96",
+      "reason": "DDoS Attack",
+      "risk_score": 50,
+      "blocked_at": "2026-03-18T12:57:04.012506",
+      "status": "blocked"
+    },
+    "10.0.0.115": {
+      "ip_address": "10.0.0.115",
+      "reason": "DDoS Attack",
+      "risk_score": 56,
+      "blocked_at": "2026-03-18T12:57:34.019334",
+      "status": "blocked"
+    },
+    "10.0.0.34": {
+      "ip_address": "10.0.0.34",
+      "reason": "DDoS Attack",
+      "risk_score": 57,
+      "blocked_at": "2026-03-18T12:57:44.007222",
+      "status": "blocked"
+    },
+    "172.16.0.102": {
+      "ip_address": "172.16.0.102",
+      "reason": "Brute Force Attack",
+      "risk_score": 56,
+      "blocked_at": "2026-03-18T12:58:04.007703",
+      "status": "blocked"
+    },
+    "172.16.0.164": {
+      "ip_address": "172.16.0.164",
+      "reason": "Brute Force Attack",
+      "risk_score": 53,
+      "blocked_at": "2026-03-18T12:58:14.010655",
+      "status": "blocked"
+    },
+    "172.16.0.131": {
+      "ip_address": "172.16.0.131",
+      "reason": "Brute Force Attack",
+      "risk_score": 58,
+      "blocked_at": "2026-03-18T12:58:24.263386",
+      "status": "blocked"
+    },
+    "172.16.0.151": {
+      "ip_address": "172.16.0.151",
+      "reason": "Brute Force Attack",
+      "risk_score": 58,
+      "blocked_at": "2026-03-18T12:58:34.013273",
+      "status": "blocked"
+    },
+    "10.0.0.140": {
+      "ip_address": "10.0.0.140",
+      "reason": "DDoS Attack",
+      "risk_score": 51,
+      "blocked_at": "2026-03-18T12:58:53.991807",
+      "status": "blocked"
+    },
+    "172.16.0.59": {
+      "ip_address": "172.16.0.59",
+      "reason": "Brute Force Attack",
+      "risk_score": 56,
+      "blocked_at": "2026-03-18T12:59:04.013217",
+      "status": "blocked"
+    },
+    "172.16.0.82": {
+      "ip_address": "172.16.0.82",
+      "reason": "Brute Force Attack",
+      "risk_score": 54,
+      "blocked_at": "2026-03-18T12:59:14.010138",
+      "status": "blocked"
+    },
+    "172.16.0.124": {
+      "ip_address": "172.16.0.124",
+      "reason": "Brute Force Attack",
+      "risk_score": 54,
+      "blocked_at": "2026-03-18T12:59:34.020331",
+      "status": "blocked"
+    },
+    "172.16.0.163": {
+      "ip_address": "172.16.0.163",
+      "reason": "Brute Force Attack",
+      "risk_score": 59,
+      "blocked_at": "2026-03-18T12:59:44.001203",
+      "status": "blocked"
+    },
+    "172.16.0.127": {
+      "ip_address": "172.16.0.127",
+      "reason": "Brute Force Attack",
+      "risk_score": 61,
+      "blocked_at": "2026-03-18T12:59:54.301086",
+      "status": "blocked"
+    },
+    "10.0.0.89": {
+      "ip_address": "10.0.0.89",
+      "reason": "DDoS Attack",
+      "risk_score": 52,
+      "blocked_at": "2026-03-18T13:00:04.667943",
+      "status": "blocked"
+    },
+    "10.0.0.226": {
+      "ip_address": "10.0.0.226",
+      "reason": "DDoS Attack",
+      "risk_score": 50,
+      "blocked_at": "2026-03-18T13:03:19.068236",
+      "status": "blocked"
+    },
+    "10.0.0.124": {
+      "ip_address": "10.0.0.124",
+      "reason": "DDoS Attack",
+      "risk_score": 55,
+      "blocked_at": "2026-03-21T19:40:57.083652",
+      "status": "blocked"
+    },
+    "10.0.0.232": {
+      "ip_address": "10.0.0.232",
+      "reason": "DDoS Attack",
+      "risk_score": 54,
+      "blocked_at": "2026-03-21T19:41:00.001271",
+      "status": "blocked"
+    },
+    "10.0.0.234": {
+      "ip_address": "10.0.0.234",
+      "reason": "DDoS Attack",
+      "risk_score": 53,
+      "blocked_at": "2026-03-21T19:41:02.681005",
+      "status": "blocked"
+    }
+  },
+  "last_updated": "2026-03-21T19:41:02.684061"
+}
